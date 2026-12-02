@@ -3,644 +3,893 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Himanshu Singh Portfolio</title>
+<title>Himanshu Singh · Web Developer</title>
 <meta name="description" content="Himanshu Singh, web developer in Dehradun. WordPress, custom PHP, Elementor, React integrations, SEO and automation. 50+ live websites maintained.">
+<meta name="theme-color" content="#0b0b0d">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Himanshu Singh">
 <meta property="og:title" content="Himanshu Singh, Web Developer">
 <meta property="og:description" content="WordPress, custom PHP, Elementor, React integrations, SEO and automation.">
 <!-- Share preview (LinkedIn, WhatsApp, X). These tags need the full address. If the site moves to
-     another domain, replace https://himanshupharswan.github.io/Himanshu-Singh-Portfolio/ in the four lines that use it. -->
-<link rel="canonical" href="https://himanshupharswan.github.io/Himanshu-Singh-Portfolio/">
-<meta property="og:url" content="https://himanshupharswan.github.io/Himanshu-Singh-Portfolio/">
-<meta property="og:image" content="https://himanshupharswan.github.io/Himanshu-Singh-Portfolio/assets/og-image.png">
+     another domain, replace https://himanshupharswan.github.io/Portfolio-Himanshu-Singh/ in the four lines that use it. -->
+<link rel="canonical" href="https://himanshupharswan.github.io/Portfolio-Himanshu-Singh/">
+<meta property="og:url" content="https://himanshupharswan.github.io/Portfolio-Himanshu-Singh/">
+<meta property="og:image" content="https://himanshupharswan.github.io/Portfolio-Himanshu-Singh/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Himanshu Singh, Web Developer: WordPress, custom PHP, Elementor, React and SEO">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Himanshu Singh, Web Developer">
 <meta name="twitter:description" content="WordPress, custom PHP, Elementor, React integrations, SEO and automation.">
-<meta name="twitter:image" content="https://himanshupharswan.github.io/Himanshu-Singh-Portfolio/assets/og-image.png">
+<meta name="twitter:image" content="https://himanshupharswan.github.io/Portfolio-Himanshu-Singh/assets/og-image.png">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="assets/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="css/style.css">
 <!-- Apply the visitor's saved light/dark choice before the page is drawn, so it never flashes the other theme. -->
-<script>try { var t = localStorage.getItem("hs-theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}</script>
+<script>try { var t = localStorage.getItem("hs-theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {} document.documentElement.classList.add("js");</script>
 </head>
 <body>
-<!--BODY-START-->
-<a class="skip" href="#about">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 
-<div class="shell">
+<!-- ============ INTRO LOADER (plays once, under a second) ============ -->
+<div class="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <span class="loader-name">Himanshu Singh</span>
+    <span class="loader-count"><b id="load-num">0</b>%</span>
+  </div>
+  <div class="loader-bar"><i></i></div>
+</div>
 
-  <!-- ============ PROFILE CARD ============ -->
-  <aside class="card" aria-label="Profile">
-    <div class="photo" data-img="profile" data-fallback="HS">
-      <span class="monogram">HS</span>
-    </div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cursor" aria-hidden="true"><i class="cursor-dot"></i><i class="cursor-ring"></i></div>
 
-    <div class="id">
-      <h1 class="name">Himanshu Singh</h1>
-      <p class="role"><span class="mono">&lt;</span><span id="typed">Web Developer</span><span class="caret" aria-hidden="true"></span><span class="mono">/&gt;</span></p>
-      <p class="tagline">WordPress &amp; PHP · Dehradun, India</p>
-    </div>
+<!-- ============ TOP BAR ============ -->
+<header class="topbar">
+  <a class="logo" href="#top" aria-label="Himanshu Singh, back to top"><span>HS</span><i></i></a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#experience">Experience</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="bar-actions">
+    <button class="kbd-btn" type="button" id="open-palette" aria-label="Open quick menu (Ctrl+K)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.96 12.05l4.25 4.24-1.42 1.42-4.24-4.25A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+      <span class="kbd"><kbd>Ctrl</kbd><kbd>K</kbd></span>
+    </button>
+    <button class="icon-btn" type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="true">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.5 5.5 0 0 1-7.54-7.54A9.1 9.1 0 0 0 12 3Z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm-1-6h2v3h-2V1Zm0 19h2v3h-2v-3ZM1 11h3v2H1v-2Zm19 0h3v2h-3v-2ZM4.22 2.81l2.12 2.12-1.41 1.42L2.8 4.22l1.42-1.41Zm13.44 13.44 2.12 2.12-1.41 1.42-2.13-2.13 1.42-1.41ZM2.81 19.78l2.12-2.12 1.42 1.41-2.13 2.12-1.41-1.41ZM16.25 6.34l2.12-2.12 1.42 1.41-2.13 2.13-1.41-1.42Z"/></svg>
+    </button>
+    <a class="btn btn-accent btn-sm hide-sm magnetic" href="#contact">Hire me</a>
+    <button class="icon-btn menu-btn" type="button" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
 
-    <ul class="facts">
-      <li><span>Experience</span><b>3 years</b></li>
-      <li><span>Live sites maintained</span><b>50+</b></li>
-      <li><span>Freelance</span><b class="ok">Available</b></li>
-    </ul>
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <nav aria-label="Menu">
+    <a href="#about"><small>01</small>About</a>
+    <a href="#services"><small>02</small>Services</a>
+    <a href="#experience"><small>03</small>Experience</a>
+    <a href="#work"><small>04</small>Work</a>
+    <a href="#contact"><small>05</small>Contact</a>
+  </nav>
+  <p class="mobile-menu-foot"><a href="mailto:himanshupharswan67@gmail.com">himanshupharswan67@gmail.com</a></p>
+</div>
 
-    <div class="actions">
-      <a class="btn primary" id="cv-link" href="assets/HimanshuSingh_WebDeveloper.pdf" target="_blank" rel="noopener">Download CV</a>
-      <a class="btn" href="#contact">Contact me</a>
-    </div>
+<main id="main">
 
-    <div class="social">
-      <a href="https://www.linkedin.com/in/himanshu-singh-web-developer/" target="_blank" rel="noopener" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.79 2.6 4.79 6V21h-4v-5c0-1.2-.02-2.73-1.66-2.73-1.67 0-1.92 1.3-1.92 2.64V21h-4V9.75Z"/></svg>
-      </a>
-      <a href="mailto:himanshupharswan67@gmail.com" aria-label="Email">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.2L4.3 7H4v.4l8 5.4 8-5.4V7h-.3L12 12.2Z"/></svg>
-      </a>
-    </div>
-  </aside>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <canvas class="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="status reveal">
+        <span class="pulse" aria-hidden="true"></span>
+        Available for freelance <span class="sep">·</span> Dehradun, India <span class="sep">·</span> <span class="clock" data-clock>--:--</span> IST
+      </p>
 
-  <!-- ============ CONTENT ============ -->
-  <main class="content">
-    <nav class="tabs" aria-label="Sections">
-      <a href="#about" class="active" aria-current="location">About</a>
-      <a href="#resume">Resume</a>
-      <a href="#work">Work</a>
-      <a href="#contact">Contact</a>
-      <button class="theme" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.5 5.5 0 0 1-7.54-7.54A9.1 9.1 0 0 0 12 3Z"/></svg>
-      </button>
-    </nav>
+      <h1 class="hero-title">
+        <span class="line"><span class="split">Himanshu</span></span>
+        <span class="line"><span class="split">Singh</span><span class="hero-dot">.</span></span>
+      </h1>
 
-    <!-- ABOUT -->
-    <section id="about" class="panel">
-      <header class="head"><p class="eyebrow">about</p><h2>I build and look after websites that need to work every day.</h2></header>
-
-      <div class="lede">
-        <p>I'm a web developer with about three years of experience across WordPress, custom PHP, Elementor, Webflow and Node.js. I've built sites from scratch, redesigned company websites, and kept 50+ live sites updated, fast and secure.</p>
-        <p>I also test across devices and browsers, report bugs to the team, and fix them. Lately that includes React apps connected to WordPress, payment gateways, API integrations, and automation in n8n and GoHighLevel.</p>
+      <div class="hero-row">
+        <p class="hero-role reveal">
+          <span class="role-label">I'm a</span>
+          <span class="role-rotator" aria-live="polite"><span id="role">Web Developer</span></span>
+        </p>
+        <p class="hero-lede reveal">I build fast WordPress &amp; custom PHP websites, connect them to React apps and payment gateways, and keep <b>50+ live sites</b> updated, quick and secure.</p>
       </div>
 
-      <dl class="stats">
-        <div><dt>Live websites maintained</dt><dd>50+</dd></div>
-        <div><dt>Custom PHP sites built from scratch</dt><dd>45+</dd></div>
-        <div><dt>Visual assets designed</dt><dd>450+</dd></div>
-        <div><dt>Traffic growth on SEO pages</dt><dd>60%</dd></div>
-      </dl>
-
-      <h3 class="sub">What I do</h3>
-      <div class="services">
-        <article><code>wp</code><h4>WordPress &amp; Elementor</h4><p>Full site builds and redesigns in Elementor, tuned for page speed and usability.</p></article>
-        <article><code>.php</code><h4>Custom PHP &amp; themes</h4><p>Custom core-PHP WordPress themes and plugins from scratch, plus custom changes on existing sites.</p></article>
-        <article><code>api</code><h4>React &amp; integrations</h4><p>React apps connected to WordPress, Razorpay and Stripe payments, REST APIs and login flows.</p></article>
-        <article><code>seo</code><h4>SEO &amp; performance</h4><p>On-page and technical SEO, site structure, Search Console, GA4 and Core Web Vitals.</p></article>
-        <article><code>n8n</code><h4>Automation</h4><p>n8n workflows and GoHighLevel templates, campaigns and workflows that save manual work.</p></article>
-        <article><code>qa</code><h4>Testing &amp; fixes</h4><p>Cross-browser and cross-device testing, clear bug reports, and the fixes that follow.</p></article>
+      <div class="hero-cta reveal">
+        <a class="btn btn-accent magnetic" href="#work">See my work
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6L13 5Z"/></svg>
+        </a>
+        <a class="btn btn-ghost magnetic" id="cv-link" href="assets/HimanshuSingh_WebDeveloper.pdf" target="_blank" rel="noopener">Download CV
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10.2l3.6-3.6L18 11l-6 6-6-6 1.4-1.4 3.6 3.6V3ZM4 19h16v2H4v-2Z"/></svg>
+        </a>
+        <div class="hero-social">
+          <a href="https://www.linkedin.com/in/himanshu-singh-web-developer/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.79 2.6 4.79 6V21h-4v-5c0-1.2-.02-2.73-1.66-2.73-1.67 0-1.92 1.3-1.92 2.64V21h-4V9.75Z"/></svg>
+          </a>
+          <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Himanshu%2C%20I%20want%20to%20discuss%20a%20Project%20with%20you" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.5-5.26c0-5.45 4.43-9.88 9.88-9.88 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88m8.41-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.9-11.9a11.82 11.82 0 0 0-3.49-8.4Z"/></svg>
+          </a>
+          <a href="mailto:himanshupharswan67@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.2L4.3 7H4v.4l8 5.4 8-5.4V7h-.3L12 12.2Z"/></svg>
+          </a>
+        </div>
       </div>
-    </section>
+    </div>
 
-    <!-- RESUME -->
-    <section id="resume" class="panel">
-      <header class="head"><p class="eyebrow">resume</p><h2>Experience</h2></header>
+    <a class="scroll-hint" href="#about" aria-label="Scroll to About">
+      <span class="mouse"><i></i></span><span>scroll</span>
+    </a>
+  </section>
 
-      <ol class="timeline">
-        <li>
-          <div class="when">Present</div>
-          <div class="what">
-            <h3>Current status</h3>
-            <p class="org">Part-time developer · Freelance projects</p>
-            <ul>
-              <li>Currently working as a part-time developer and taking on freelance projects.</li>
-            </ul>
-          </div>
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-label="Tools I work with">
+    <div class="marquee-track">
+      <span>WordPress</span><b>✦</b><span>Custom PHP</span><b>✦</b><span>Elementor</span><b>✦</b><span>React.js</span><b>✦</b><span>Node.js</span><b>✦</b><span>Webflow</span><b>✦</b><span>Shopify</span><b>✦</b><span>Stripe</span><b>✦</b><span>Razorpay</span><b>✦</b><span>n8n</span><b>✦</b><span>GoHighLevel</span><b>✦</b><span>Technical SEO</span><b>✦</b><span>Core Web Vitals</span><b>✦</b><span>Figma</span><b>✦</b>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT (bento grid) ============ -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow"><span>01</span> About</p>
+        <h2>I build and look after websites that <em>need to work every day.</em></h2>
+      </header>
+
+      <div class="bento">
+        <article class="tile tile-intro reveal spot">
+          <p>I'm a web developer with about <b>three years</b> of experience across WordPress, custom PHP, Elementor, Webflow and Node.js. I've built sites from scratch, redesigned company websites, and kept 50+ live sites updated, fast and secure.</p>
+          <p>I also test across devices and browsers, report bugs to the team, and fix them. Lately that includes React apps connected to WordPress, payment gateways, API integrations, and automation in n8n and GoHighLevel.</p>
+        </article>
+
+        <article class="tile tile-photo reveal spot">
+          <div class="photo" data-img="profile" data-fallback="HS"><span class="monogram">HS</span></div>
+          <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="ring-path" d="M100 100m-82 0a82 82 0 1 1 164 0a82 82 0 1 1-164 0"/></defs>
+            <text><textPath href="#ring-path">WEB DEVELOPER • WORDPRESS • CUSTOM PHP • AUTOMATION • </textPath></text>
+          </svg>
+        </article>
+
+        <article class="tile tile-stat reveal spot"><b class="count" data-to="50" data-suffix="+">50+</b><span>Live websites maintained</span></article>
+        <article class="tile tile-stat reveal spot"><b class="count" data-to="45" data-suffix="+">45+</b><span>Custom PHP sites built from scratch</span></article>
+        <article class="tile tile-stat reveal spot"><b class="count" data-to="450" data-suffix="+">450+</b><span>Visual assets designed</span></article>
+        <article class="tile tile-stat reveal spot"><b class="count" data-to="60" data-suffix="%">60%</b><span>Traffic growth on SEO pages</span></article>
+
+        <article class="tile tile-now reveal spot">
+          <p class="tile-label">Right now</p>
+          <p class="tile-big">Part-time developer &amp; freelance projects</p>
+          <p class="tile-note"><span class="pulse" aria-hidden="true"></span> Open to new work</p>
+        </article>
+
+        <article class="tile tile-place reveal spot">
+          <p class="tile-label">Based in</p>
+          <p class="tile-big">Dehradun,<br>Uttarakhand</p>
+          <p class="tile-note">Local time <b data-clock>--:--</b></p>
+          <svg class="tile-mtn" viewBox="0 0 200 80" aria-hidden="true"><path d="M0 80 46 26l22 24 34-42 40 46 18-16 40 42Z"/></svg>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow"><span>02</span> Services</p>
+        <h2>What I can do <em>for you.</em></h2>
+      </header>
+
+      <ol class="services">
+        <li class="svc reveal">
+          <span class="svc-num">01</span>
+          <h3>WordPress &amp; Elementor</h3>
+          <p>Full site builds and redesigns in Elementor, tuned for page speed and usability.</p>
+          <code>wp</code>
         </li>
-        <li>
-          <div class="when">Feb 2026 – Apr 2026</div>
-          <div class="what">
-            <h3>Senior Designer and Developer</h3>
-            <p class="org"><a href="https://abbottechnologies.com/" target="_blank" rel="noopener">Abbot Technologies</a> · Full-time, Dehradun (onsite)</p>
-            <ul>
-              <li>Led development of 2 live websites in Elementor, tuning page speed and usability.</li>
-              <li>Connected a React app to WordPress, set up the Stripe payment gateway and API integrations, and built login/logout.</li>
-              <li>Created website designs and layouts in Figma.</li>
-              <li>Built GoHighLevel templates, campaigns and workflows that are simple to follow and manage.</li>
-              <li>Built an n8n automation that generates and schedules social media posts.</li>
-              <li>Tested the websites and React app on multiple devices, reported bugs and fixed them.</li>
-            </ul>
-          </div>
+        <li class="svc reveal">
+          <span class="svc-num">02</span>
+          <h3>Custom PHP &amp; themes</h3>
+          <p>Custom core-PHP WordPress themes and plugins from scratch, plus custom changes on existing sites.</p>
+          <code>.php</code>
         </li>
-        <li>
-          <div class="when">Mar 2025 – Feb 2026</div>
-          <div class="what">
-            <h3>Web Developer</h3>
-            <p class="org"><a href="https://in.linkedin.com/company/xaca-technologies-solution-pvt-ltd" target="_blank" rel="noopener">Xaca Technologies Pvt. Ltd.</a> · Full-time, Dehradun (onsite)</p>
-            <ul>
-              <li>Built 45+ websites from scratch in custom PHP, focused on speed and functionality.</li>
-              <li>Redesigned the company website in Elementor to improve engagement and visual design.</li>
-              <li>Developed custom WordPress plugins and integrated the Razorpay payment gateway.</li>
-              <li>Built 3 client websites from scratch with Elementor, Webflow and Node.js.</li>
-              <li>Maintained 50+ live websites: updates, custom PHP changes, performance and security.</li>
-              <li>Applied on-page and technical SEO to help search rankings, and used Google Search Console to find and resolve site errors.</li>
-              <li>Managed website hosting and deployment, improved Core Web Vitals, and tracked site traffic with GA4.</li>
-              <li>Checked sites across browsers and devices, reported bugs, and fixed them.</li>
-            </ul>
-          </div>
+        <li class="svc reveal">
+          <span class="svc-num">03</span>
+          <h3>React &amp; integrations</h3>
+          <p>React apps connected to WordPress, Razorpay and Stripe payments, REST APIs and login flows.</p>
+          <code>api</code>
         </li>
-        <li>
-          <div class="when">Jan 2024 – Jan 2025</div>
-          <div class="what">
-            <h3>Junior Web Developer</h3>
-            <p class="org"><a href="https://spiraclethemes.com/" target="_blank" rel="noopener">Spiracle Themes</a> · Full-time, Dehradun (onsite)</p>
-            <ul>
-              <li>Built 2+ live projects with custom core-PHP WordPress themes, using Git and GitHub.</li>
-              <li>Designed 450+ visual assets in Canva, Microsoft Designer and Photoshop, lifting engagement by 30%.</li>
-              <li>Built responsive, SEO-friendly pages that contributed to a 60% increase in traffic.</li>
-              <li>Collaborated with the team on Shopify projects and Figma designs.</li>
-            </ul>
-          </div>
+        <li class="svc reveal">
+          <span class="svc-num">04</span>
+          <h3>SEO &amp; performance</h3>
+          <p>On-page and technical SEO, site structure, Search Console, GA4 and Core Web Vitals.</p>
+          <code>seo</code>
+        </li>
+        <li class="svc reveal">
+          <span class="svc-num">05</span>
+          <h3>Automation</h3>
+          <p>n8n workflows and GoHighLevel templates, campaigns and workflows that save manual work.</p>
+          <code>n8n</code>
+        </li>
+        <li class="svc reveal">
+          <span class="svc-num">06</span>
+          <h3>Testing &amp; fixes</h3>
+          <p>Cross-browser and cross-device testing, clear bug reports, and the fixes that follow.</p>
+          <code>qa</code>
         </li>
       </ol>
+    </div>
+  </section>
 
-      <h3 class="sub">Internships &amp; contract work</h3>
-      <ul class="rows">
-        <li><span>UI/UX Intern · <a href="https://cyberclipper.com/" target="_blank" rel="noopener">CyberClipper InfoTech LLP</a></span><em>Remote</em><time>Sep – Dec 2025</time></li>
-        <li><span>Digital Marketing, SEO &amp; Web Dev · <a href="https://aiwithashok.com/" target="_blank" rel="noopener">AI With Ashok</a> (UK)</span><em>Remote</em><time>Dec 2024 – Jan 2025</time></li>
-        <li><span>Python Development Intern · <a href="https://futureinterns.com/" target="_blank" rel="noopener">Future Interns</a></span><em>Remote</em><time>Aug – Sep 2024</time></li>
-        <li><span>WordPress Developer Intern · <a href="https://in.linkedin.com/company/investors-forum-india" target="_blank" rel="noopener">Investors Forum India</a></span><em>Onsite</em><time>Aug – Nov 2023</time></li>
-        <li><span>Web Development Intern · <a href="https://in.linkedin.com/company/teachnook" target="_blank" rel="noopener">Teachnook</a></span><em>Remote</em><time>Sep – Nov 2022</time></li>
-      </ul>
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section" id="experience">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow"><span>03</span> Experience</p>
+        <h2>Where I've <em>worked.</em></h2>
+      </header>
 
-      <h3 class="sub">Skills</h3>
-      <div class="skills">
-        <div><h4>Languages &amp; web</h4><p><i>HTML5</i><i>CSS3</i><i>JavaScript</i><i>PHP</i><i>SQL</i></p></div>
-        <div><h4>Frameworks &amp; backend</h4><p><i>React.js</i><i>Node.js</i><i>REST APIs</i><i>MySQL</i><i>Oracle</i><i>Hosting &amp; deployment</i></p></div>
-        <div><h4>CMS &amp; builders</h4><p><i>WordPress</i><i>Custom plugins</i><i>Elementor</i><i>Webflow</i><i>Shopify</i></p></div>
-        <div><h4>SEO &amp; performance</h4><p><i>Technical SEO</i><i>On-page SEO</i><i>Search Console</i><i>Core Web Vitals</i><i>GA4</i><i>Speed optimisation</i></p></div>
-        <div><h4>Integrations</h4><p><i>Razorpay</i><i>Stripe</i><i>WordPress + React</i><i>API integration</i></p></div>
-        <div><h4>Automation &amp; AI</h4><p><i>n8n</i><i>GoHighLevel</i><i>Claude</i><i>ChatGPT</i><i>Gemini</i></p></div>
-        <div><h4>Testing</h4><p><i>Cross-browser</i><i>Cross-device</i><i>Responsive</i><i>Debugging</i></p></div>
-        <div><h4>Design &amp; tools</h4><p><i>Figma</i><i>Canva</i><i>Photoshop</i><i>Git / GitHub</i><i>VS Code</i></p></div>
+      <div class="exp-layout">
+        <ol class="timeline">
+          <li class="job reveal">
+            <button class="job-head" type="button" aria-expanded="false">
+              <span class="job-when">Present</span>
+              <span class="job-title">Current status</span>
+              <span class="job-org">Part-time developer · Freelance projects</span>
+              <span class="job-plus" aria-hidden="true"></span>
+            </button>
+            <div class="job-body"><div>
+              <ul>
+                <li>Currently working as a part-time developer and taking on freelance projects.</li>
+              </ul>
+            </div></div>
+          </li>
+          <li class="job reveal open">
+            <button class="job-head" type="button" aria-expanded="true">
+              <span class="job-when">Feb 2026 – Apr 2026</span>
+              <span class="job-title">Senior Designer and Developer</span>
+              <span class="job-org">Abbot Technologies · Full-time, Dehradun (onsite)</span>
+              <span class="job-plus" aria-hidden="true"></span>
+            </button>
+            <div class="job-body"><div>
+              <ul>
+                <li>Led development of 2 live websites in Elementor, tuning page speed and usability.</li>
+                <li>Connected a React app to WordPress, set up the Stripe payment gateway and API integrations, and built login/logout.</li>
+                <li>Created website designs and layouts in Figma.</li>
+                <li>Built GoHighLevel templates, campaigns and workflows that are simple to follow and manage.</li>
+                <li>Built an n8n automation that generates and schedules social media posts.</li>
+                <li>Tested the websites and React app on multiple devices, reported bugs and fixed them.</li>
+              </ul>
+              <a class="job-link" href="https://abbottechnologies.com/" target="_blank" rel="noopener">abbottechnologies.com ↗</a>
+            </div></div>
+          </li>
+          <li class="job reveal">
+            <button class="job-head" type="button" aria-expanded="false">
+              <span class="job-when">Mar 2025 – Feb 2026</span>
+              <span class="job-title">Web Developer</span>
+              <span class="job-org">Xaca Technologies Pvt. Ltd. · Full-time, Dehradun (onsite)</span>
+              <span class="job-plus" aria-hidden="true"></span>
+            </button>
+            <div class="job-body"><div>
+              <ul>
+                <li>Built 45+ websites from scratch in custom PHP, focused on speed and functionality.</li>
+                <li>Redesigned the company website in Elementor to improve engagement and visual design.</li>
+                <li>Developed custom WordPress plugins and integrated the Razorpay payment gateway.</li>
+                <li>Built 3 client websites from scratch with Elementor, Webflow and Node.js.</li>
+                <li>Maintained 50+ live websites: updates, custom PHP changes, performance and security.</li>
+                <li>Applied on-page and technical SEO to help search rankings, and used Google Search Console to find and resolve site errors.</li>
+                <li>Managed website hosting and deployment, improved Core Web Vitals, and tracked site traffic with GA4.</li>
+                <li>Checked sites across browsers and devices, reported bugs, and fixed them.</li>
+              </ul>
+              <a class="job-link" href="https://in.linkedin.com/company/xaca-technologies-solution-pvt-ltd" target="_blank" rel="noopener">Xaca on LinkedIn ↗</a>
+            </div></div>
+          </li>
+          <li class="job reveal">
+            <button class="job-head" type="button" aria-expanded="false">
+              <span class="job-when">Jan 2024 – Jan 2025</span>
+              <span class="job-title">Junior Web Developer</span>
+              <span class="job-org">Spiracle Themes · Full-time, Dehradun (onsite)</span>
+              <span class="job-plus" aria-hidden="true"></span>
+            </button>
+            <div class="job-body"><div>
+              <ul>
+                <li>Built 2+ live projects with custom core-PHP WordPress themes, using Git and GitHub.</li>
+                <li>Designed 450+ visual assets in Canva, Microsoft Designer and Photoshop, lifting engagement by 30%.</li>
+                <li>Built responsive, SEO-friendly pages that contributed to a 60% increase in traffic.</li>
+                <li>Collaborated with the team on Shopify projects and Figma designs.</li>
+              </ul>
+              <a class="job-link" href="https://spiraclethemes.com/" target="_blank" rel="noopener">spiraclethemes.com ↗</a>
+            </div></div>
+          </li>
+        </ol>
+
+        <aside class="side-col">
+          <div class="side-card reveal">
+            <h3 class="side-title">Internships &amp; contract work</h3>
+            <ul class="mini-list">
+              <li><b>UI/UX Intern</b><span><a href="https://cyberclipper.com/" target="_blank" rel="noopener">CyberClipper InfoTech LLP</a> · Remote</span><time>Sep – Dec 2025</time></li>
+              <li><b>Digital Marketing, SEO &amp; Web Dev</b><span><a href="https://aiwithashok.com/" target="_blank" rel="noopener">AI With Ashok</a> (UK) · Remote</span><time>Dec 2024 – Jan 2025</time></li>
+              <li><b>Python Development Intern</b><span><a href="https://futureinterns.com/" target="_blank" rel="noopener">Future Interns</a> · Remote</span><time>Aug – Sep 2024</time></li>
+              <li><b>WordPress Developer Intern</b><span><a href="https://in.linkedin.com/company/investors-forum-india" target="_blank" rel="noopener">Investors Forum India</a> · Onsite</span><time>Aug – Nov 2023</time></li>
+              <li><b>Web Development Intern</b><span><a href="https://in.linkedin.com/company/teachnook" target="_blank" rel="noopener">Teachnook</a> · Remote</span><time>Sep – Nov 2022</time></li>
+            </ul>
+          </div>
+
+          <div class="side-card reveal">
+            <h3 class="side-title">Education</h3>
+            <ul class="mini-list">
+              <li><b>B.Tech, Computer Science and Engineering</b><span>Graphic Era Hill University, Dehradun</span><time>Aug 2020 – Jun 2024 · CGPA 7.48/10</time></li>
+              <li><b>Senior Secondary (10+2)</b><span>Kendriya Vidyalaya, Indian Military Academy, Dehradun</span><time>May 2020 · 79.0%</time></li>
+            </ul>
+          </div>
+
+          <div class="side-card reveal">
+            <h3 class="side-title">Certifications</h3>
+            <ul class="mini-list">
+              <li><b>Python Basics</b><span>Geekster &amp; Coursera</span><time>2023</time></li>
+              <li><b>Advanced Cyber Security: Threats and Governance</b><span>Great Learning</span><time>2023</time></li>
+              <li><b>UI/UX Design</b><span>Investors Forum India</span><time>2023</time></li>
+            </ul>
+          </div>
+        </aside>
       </div>
 
-      <div class="split">
-        <div>
-          <h3 class="sub">Education</h3>
-          <ul class="edu">
-            <li><h4>B.Tech, Computer Science and Engineering</h4><p>Graphic Era Hill University, Dehradun</p><p class="meta">Aug 2020 – Jun 2024 · CGPA 7.48/10</p></li>
-            <li><h4>Senior Secondary (10+2)</h4><p>Kendriya Vidyalaya, Indian Military Academy, Dehradun</p><p class="meta">May 2020 · 79.0%</p></li>
-          </ul>
+      <!-- Skills: hover or tap a category to light up its tools -->
+      <div class="skills reveal">
+        <div class="skills-head">
+          <h3 class="side-title">Skills &amp; tools</h3>
+          <p class="hint">Pick a category to light up its tools</p>
         </div>
-        <div>
-          <h3 class="sub">Certifications</h3>
-          <ul class="edu">
-            <li><h4>Python Basics</h4><p>Geekster &amp; Coursera</p><p class="meta">2023</p></li>
-            <li><h4>Advanced Cyber Security: Threats and Governance</h4><p>Great Learning</p><p class="meta">2023</p></li>
-            <li><h4>UI/UX Design</h4><p>Investors Forum India</p><p class="meta">2023</p></li>
-          </ul>
+        <div class="skill-cats" role="group" aria-label="Skill categories">
+          <button type="button" data-skill="all" aria-pressed="true" class="on">Everything</button>
+          <button type="button" data-skill="lang" aria-pressed="false">Languages &amp; web</button>
+          <button type="button" data-skill="back" aria-pressed="false">Frameworks &amp; backend</button>
+          <button type="button" data-skill="cms" aria-pressed="false">CMS &amp; builders</button>
+          <button type="button" data-skill="seo" aria-pressed="false">SEO &amp; performance</button>
+          <button type="button" data-skill="int" aria-pressed="false">Integrations</button>
+          <button type="button" data-skill="auto" aria-pressed="false">Automation &amp; AI</button>
+          <button type="button" data-skill="test" aria-pressed="false">Testing</button>
+          <button type="button" data-skill="design" aria-pressed="false">Design &amp; tools</button>
         </div>
+        <ul class="skill-cloud">
+          <li data-s="lang">HTML5</li><li data-s="lang">CSS3</li><li data-s="lang">JavaScript</li><li data-s="lang">PHP</li><li data-s="lang">SQL</li>
+          <li data-s="back">React.js</li><li data-s="back">Node.js</li><li data-s="back">REST APIs</li><li data-s="back">MySQL</li><li data-s="back">Oracle</li><li data-s="back">Hosting &amp; deployment</li>
+          <li data-s="cms">WordPress</li><li data-s="cms">Custom plugins</li><li data-s="cms">Elementor</li><li data-s="cms">Webflow</li><li data-s="cms">Shopify</li>
+          <li data-s="seo">Technical SEO</li><li data-s="seo">On-page SEO</li><li data-s="seo">Search Console</li><li data-s="seo">Core Web Vitals</li><li data-s="seo">GA4</li><li data-s="seo">Speed optimisation</li>
+          <li data-s="int">Razorpay</li><li data-s="int">Stripe</li><li data-s="int">WordPress + React</li><li data-s="int">API integration</li>
+          <li data-s="auto">n8n</li><li data-s="auto">GoHighLevel</li><li data-s="auto">Claude</li><li data-s="auto">ChatGPT</li><li data-s="auto">Gemini</li>
+          <li data-s="test">Cross-browser</li><li data-s="test">Cross-device</li><li data-s="test">Responsive</li><li data-s="test">Debugging</li>
+          <li data-s="design">Figma</li><li data-s="design">Canva</li><li data-s="design">Photoshop</li><li data-s="design">Git / GitHub</li><li data-s="design">VS Code</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <header class="sec-head sec-head-row reveal">
+        <div>
+          <p class="eyebrow"><span>04</span> Work</p>
+          <h2>Selected <em>projects.</em></h2>
+        </div>
+        <p class="sec-note">Click any project for a closer look. Live sites open in a new tab.</p>
+      </header>
+
+      <div class="filters reveal" role="group" aria-label="Filter projects">
+        <button type="button" class="on" data-filter="all" aria-pressed="true">All <sup></sup></button>
+        <button type="button" data-filter="wordpress" aria-pressed="false">WordPress <sup></sup></button>
+        <button type="button" data-filter="custom-themes" aria-pressed="false">Custom themes <sup></sup></button>
+        <button type="button" data-filter="integration" aria-pressed="false">Integrations <sup></sup></button>
+        <button type="button" data-filter="automation" aria-pressed="false">Automation <sup></sup></button>
       </div>
 
-      <h3 class="sub">Beyond work</h3>
-      <div class="hobbies">
-        <button type="button" class="hobby h-moto">
-          <svg class="stage" viewBox="0 0 160 72" aria-hidden="true">
-            <path class="road" d="M0 66h160"/>
-            <g class="smoke">
-              <circle class="puff" cx="34" cy="52" r="5"/><circle class="puff" cx="58" cy="52" r="6"/><circle class="puff" cx="84" cy="51" r="6"/><circle class="puff" cx="110" cy="51" r="7"/><circle class="puff" cx="136" cy="50" r="7"/>
-            </g>
-            <g class="moto"><g class="moto-tilt">
-              <g class="tyre rear"><circle class="rim" cx="52" cy="53" r="11"/><path class="spoke" d="M52 42v22M41 53h22"/></g>
-              <g class="tyre front"><circle class="rim" cx="102" cy="53" r="11"/><path class="spoke" d="M102 42v22M91 53h22"/></g>
-              <path class="pipe" d="M72 50H42"/>
-              <path class="metal" d="M52 53 68 39M72 49 102 53M91 25 102 53"/>
-              <path class="body" d="M64 33c6-10 20-12 30-7l-3 13H66Z"/>
-              <path class="dark" d="M46 32h20l-2 8H50ZM68 40h18v11H70Z"/>
-              <path class="metal" d="m91 25-5-8h9"/>
-              <circle class="lamp" cx="97" cy="28" r="3.5"/>
-              <path class="rider" d="m58 31 12-15 14 5M58 31l12 6 2 12"/>
-              <circle class="helmet" cx="73" cy="9" r="6.5"/>
-            </g></g>
-          </svg>
-          <b>Motorcycle riding</b><span>Open roads on two wheels</span>
-        </button>
-        <button type="button" class="hobby h-cube" aria-label="Puzzles: Rubik's Cube. Tap to scramble it.">
-          <div class="stage rc" aria-hidden="true"><div class="rc-body"></div></div>
-          <b>Puzzles</b><span>Rubik's Cube: tap to scramble</span>
-        </button>
-        <button type="button" class="hobby h-book">
-          <svg class="stage" viewBox="0 0 160 72" aria-hidden="true">
-            <path class="cover" d="M80 19C70 11 52 9 34 12v46c18-3 36-1 46 7 10-8 28-10 46-7V12c-18-3-36-1-46 7Z"/>
-            <path class="leaf" d="M80 21C70 14 54 12 39 15v39c15-3 31-1 41 6Z"/>
-            <path class="leaf" d="M80 21c10-7 26-9 41-6v39c-15-3-31-1-41 6Z"/>
-            <path class="lines" d="M47 25c9-1 19 0 26 4M47 34c9-1 19 0 26 4M47 43c9-1 19 0 26 4M113 25c-9-1-19 0-26 4M113 34c-9-1-19 0-26 4M113 43c-9-1-19 0-26 4"/>
-            <path class="flip f1" d="M80 21c10-7 26-9 41-6v39c-15-3-31-1-41 6Z"/>
-            <path class="flip f2" d="M80 21c10-7 26-9 41-6v39c-15-3-31-1-41 6Z"/>
-            <path class="flip f3" d="M80 21c10-7 26-9 41-6v39c-15-3-31-1-41 6Z"/>
-            <path class="spark s1" d="m28 8 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
-            <path class="spark s2" d="m132 4 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
-          </svg>
-          <b>Itihasa epics</b><span>Reading the Mahabharata &amp; Ramayana</span>
-        </button>
-        <button type="button" class="hobby h-gym">
-          <svg class="stage" viewBox="0 0 160 72" aria-hidden="true">
-            <path class="floor" d="M40 69h80"/>
-            <g class="lifter">
-              <path class="limb" d="m80 47-10 21M80 47l10 21M80 30v17"/>
-              <circle class="head" cx="80" cy="21" r="6"/>
-              <path class="limb arm" d="M80 32 60 7M80 32l20-25"/>
-            </g>
-            <g class="bar">
-              <path class="limb" d="M38 7h84"/>
-              <rect class="plate" x="42" y="-5" width="6" height="24" rx="2"/><rect class="plate" x="50" y="-1" width="5" height="16" rx="2"/>
-              <rect class="plate" x="112" y="-5" width="6" height="24" rx="2"/><rect class="plate" x="105" y="-1" width="5" height="16" rx="2"/>
-            </g>
-          </svg>
-          <b>Physical workouts</b><span>Staying strong and active</span>
-        </button>
-        <button type="button" class="hobby h-trek">
-          <svg class="stage" viewBox="0 0 160 72" aria-hidden="true">
-            <circle class="sun" cx="130" cy="17" r="9"/>
-            <path class="far" d="m78 70 30-40 38 40Z"/>
-            <path class="peak" d="M14 70 72 12l34 58Z"/>
-            <path class="snow" d="m72 12 13 22-8-5-6 7-6-6-9 5Z"/>
-            <g class="flag"><path class="pole" d="M72 12V-2"/><path class="cloth" d="m72-2 13 4-13 4Z"/></g>
-            <g class="hiker"><circle class="hk-head" cx="0" cy="-11" r="2.8"/><path class="hk-body" d="M0-8v6m0 0-3 6m3-6 3 6M0-6l4 3"/></g>
-          </svg>
-          <b>Mountain trekking</b><span>Long trails and high views</span>
-        </button>
-        <button type="button" class="hobby h-film">
-          <svg class="stage" viewBox="0 0 160 72" aria-hidden="true">
-            <rect class="slate" x="48" y="30" width="64" height="38" rx="4"/>
-            <path class="play" d="m73 38 20 11-20 11Z"/>
-            <g class="clap">
-              <rect class="slate" x="48" y="17" width="64" height="11" rx="2"/>
-              <path class="stripes" d="m56 17 7 11M70 17l7 11M84 17l7 11M98 17l7 11"/>
-            </g>
-            <path class="spark s1" d="m28 16 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
-            <path class="spark s2" d="m132 8 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
-            <path class="spark s3" d="m134 48 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
-          </svg>
-          <b>Movies &amp; anime</b><span>Great stories on screen</span>
-        </button>
-        <button type="button" class="hobby h-learn">
-          <svg class="stage" viewBox="0 0 160 72" aria-hidden="true">
-            <rect class="frame" x="40" y="6" width="80" height="50" rx="4"/>
-            <rect class="screen" x="44" y="10" width="72" height="42" rx="2"/>
-            <path class="base" d="M30 58h100l-6 8H36Z"/>
-            <path class="lesson" d="M52 20h24M52 28h16"/>
-            <g class="cap">
-              <path class="cap-band" d="M89 25v6c4 3 10 3 14 0v-6Z"/>
-              <path class="cap-top" d="m96 14 15 7-15 7-15-7Z"/>
-              <path class="tassel" d="M111 21v9"/>
-            </g>
-            <rect class="track" x="52" y="41" width="56" height="4" rx="2"/>
-            <rect class="progress" x="52" y="41" width="56" height="4" rx="2"/>
-            <path class="spark s1" d="m28 8 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
-            <path class="spark s2" d="m132 4 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
-          </svg>
-          <b>Learning new tech</b><span>New skills through online courses</span>
-        </button>
-        <button type="button" class="hobby h-news">
-          <svg class="stage" viewBox="0 0 160 72" aria-hidden="true">
-            <rect class="paper" x="30" y="3" width="100" height="42" rx="3"/>
-            <rect class="title" x="37" y="9" width="46" height="7" rx="1"/>
-            <path class="headline" d="M37 23h50M37 30h42M37 37h48"/>
-            <g class="chip">
-              <rect class="chip-body" x="99" y="15" width="18" height="18" rx="2"/>
-              <rect class="chip-core" x="104" y="20" width="8" height="8" rx="1"/>
-              <path class="pins" d="M103 11v4M108 11v4M113 11v4M103 33v4M108 33v4M113 33v4M95 19h4M95 24h4M95 29h4M117 19h4M117 24h4M117 29h4"/>
-            </g>
-            <path class="road" d="M0 69h160"/>
-            <g class="traffic">
-              <g class="car">
-                <path class="car-body" d="M10 65v-5c0-1 1-2 2-2l6-1 6-6h14l7 6 5 1c1 0 2 1 2 2v5Z"/>
-                <path class="car-glass" d="m22 57 4-4h5v4Zm12-4h3l4 4h-7Z"/>
-                <circle class="wheel" cx="20" cy="65" r="4"/><circle class="wheel" cx="42" cy="65" r="4"/>
-              </g>
-              <g class="news-bike">
-                <circle class="bike-wheel" cx="112" cy="64" r="5"/><circle class="bike-wheel" cx="133" cy="64" r="5"/>
-                <path class="bike-frame" d="m112 64 9-9h9l3 9M121 55l-5-2M130 55l-2-6h5"/>
-                <path class="bike-tank" d="M119 55c2-4 8-4 11 0Z"/>
-              </g>
-            </g>
-          </svg>
-          <b>Tech &amp; auto news</b><span>Electronics, plus trending bikes &amp; cars</span>
-        </button>
-        <button type="button" class="hobby h-foot">
-          <svg class="stage" viewBox="0 0 160 72" aria-hidden="true">
-            <path class="pitch" d="M6 67h148"/>
-            <g class="goal">
-              <path class="net" d="M112 24h36v43M112 34h36M112 44h36M112 54h36M124 24v43M136 24v43"/>
-              <path class="post" d="M112 67V22h38v45"/>
-            </g>
-            <g class="ball"><g class="ball-spin">
-              <circle class="ball-skin" cx="24" cy="57" r="9"/>
-              <path class="ball-mark" d="m24 52 4.5 3.3-1.7 5.3h-5.6l-1.7-5.3ZM24 52v-5M28.5 55.3l4.6-1.5M26.8 60.6l2.9 3.9M21.2 60.6l-2.9 3.9M19.5 55.3l-4.6-1.5"/>
-            </g></g>
-            <path class="spark s1" d="m100 8 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
-            <path class="spark s2" d="m132 2 2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/>
-          </svg>
-          <b>Football</b><span>1st place at Graphic Era University, 2024</span>
-        </button>
-      </div>
-    </section>
-
-    <!-- WORK -->
-    <section id="work" class="panel">
-      <div class="work-bar">
-      <header class="head"><p class="eyebrow">work</p><h2>Selected projects</h2></header>
-
-      <div class="filters" role="group" aria-label="Filter projects">
-        <button type="button" class="on" data-filter="all" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>All</button>
-        <button type="button" data-filter="wordpress" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 3.979-2.156 7.456-5.363 9.325l3.295-9.527c.615-1.54.82-2.771.82-3.864 0-.405-.026-.78-.07-1.11m-7.981.105c.647-.03 1.232-.105 1.232-.105.582-.075.514-.93-.067-.899 0 0-1.755.135-2.88.135-1.064 0-2.85-.15-2.85-.15-.585-.03-.661.855-.075.885 0 0 .54.061 1.125.09l1.68 4.605-2.37 7.08L5.354 6.9c.649-.03 1.234-.1 1.234-.1.585-.075.516-.93-.065-.896 0 0-1.746.138-2.874.138-.2 0-.438-.008-.69-.015C4.911 3.15 8.235 1.215 12 1.215c2.809 0 5.365 1.072 7.286 2.833-.046-.003-.091-.009-.141-.009-1.06 0-1.812.923-1.812 1.914 0 .89.513 1.643 1.06 2.531.411.72.89 1.643.89 2.977 0 .915-.354 1.994-.821 3.479l-1.075 3.585-3.9-11.61.001.014zM12 22.784c-1.059 0-2.081-.153-3.048-.437l3.237-9.406 3.315 9.087c.024.053.05.101.078.149-1.12.393-2.325.609-3.582.609M1.211 12c0-1.564.336-3.05.935-4.39L7.29 21.709C3.694 19.96 1.212 16.271 1.211 12M12 0C5.385 0 0 5.385 0 12s5.385 12 12 12 12-5.385 12-12S18.615 0 12 0"/></svg>WordPress</button>
-        <button type="button" data-filter="custom-themes" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0 0 18c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16c2.76 0 5-2.24 5-5 0-4.42-4.03-8-9-8Zm-5.5 9a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm3-4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm3 4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Z"/></svg>Custom Themes</button>
-        <button type="button" data-filter="integration" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11H19V7c0-1.1-.9-2-2-2h-4V3.5a2.5 2.5 0 0 0-5 0V5H4c-1.1 0-2 .9-2 2v3.8h1.5c1.49 0 2.7 1.21 2.7 2.7s-1.21 2.7-2.7 2.7H2V20c0 1.1.9 2 2 2h3.8v-1.5c0-1.49 1.21-2.7 2.7-2.7s2.7 1.21 2.7 2.7V22H17c1.1 0 2-.9 2-2v-4h1.5a2.5 2.5 0 0 0 0-5Z"/></svg>Integrations</button>
-        <button type="button" data-filter="automation" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg>Automation</button>
-      </div>
-      </div>
-
-      <div class="works">
-        <article class="work" data-cat="integration">
-          <div class="thumb" data-img="bullstreetedge" data-fallback="BullStreetEdge"></div>
-          <div class="body">
+      <!-- Each project: data-cat = filter, data-img = image key in js/config.js, data-url = address shown in the window bar -->
+      <div class="projects">
+        <article class="proj proj-feature" data-cat="integration">
+          <button class="proj-shot" type="button" aria-label="Open BullStreetEdge details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>bullstreetedge.com</span></span>
+            <span class="thumb" data-img="bullstreetedge" data-fallback="BullStreetEdge"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · React · PHP</p>
             <h3>BullStreetEdge</h3>
-            <p>Built the bullstreetedge.com website and integrated it with the React web app, working with the React development team.</p>
+            <p class="desc">Built the bullstreetedge.com website and integrated it with the React web app, working with the React development team.</p>
             <p class="links"><a href="https://bullstreetedge.com" target="_blank" rel="noopener">bullstreetedge.com ↗</a><a href="https://app.bullstreetedge.com" target="_blank" rel="noopener">app.bullstreetedge.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="custom-themes">
-          <div class="thumb" data-img="wpthemes" data-fallback="Custom WP Themes"></div>
-          <div class="body">
+        <article class="proj" data-cat="custom-themes">
+          <button class="proj-shot" type="button" aria-label="Open Custom WordPress themes details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>github · themes</span></span>
+            <span class="thumb" data-img="wpthemes" data-fallback="Custom WP Themes"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">PHP · HTML · CSS · JavaScript</p>
             <h3>Custom WordPress themes</h3>
-            <p>Several themes written from scratch in core PHP, covering both the front end and the back end, versioned on GitHub.</p>
+            <p class="desc">Several themes written from scratch in core PHP, covering both the front end and the back end, versioned on GitHub.</p>
           </div>
         </article>
 
-        <article class="work" data-cat="wordpress">
-          <div class="thumb" data-img="qualityroofs" data-fallback="Quality Roofs &amp; Exteriors"></div>
-          <div class="body">
+        <article class="proj" data-cat="wordpress">
+          <button class="proj-shot" type="button" aria-label="Open Quality Roofs &amp; Exteriors details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>qualityroofsandexteriors.com</span></span>
+            <span class="thumb" data-img="qualityroofs" data-fallback="Quality Roofs &amp; Exteriors"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · Elementor</p>
             <h3>Quality Roofs &amp; Exteriors</h3>
-            <p>Designed and built this WordPress site for a Delaware roofing contractor, then optimized its speed and performance.</p>
+            <p class="desc">Designed and built this WordPress site for a Delaware roofing contractor, then optimized its speed and performance.</p>
             <p class="links"><a href="https://qualityroofsandexteriors.com/" target="_blank" rel="noopener">qualityroofsandexteriors.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="wordpress">
-          <div class="thumb" data-img="superduper" data-fallback="Super Duper Heating &amp; Cooling"></div>
-          <div class="body">
+        <article class="proj" data-cat="wordpress">
+          <button class="proj-shot" type="button" aria-label="Open Super Duper Heating &amp; Cooling details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>superduperservices.com</span></span>
+            <span class="thumb" data-img="superduper" data-fallback="Super Duper Heating &amp; Cooling"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · Elementor</p>
             <h3>Super Duper Heating &amp; Cooling</h3>
-            <p>Designed and developed a fast WordPress site that presents AC, furnace, HVAC and plumbing services clearly.</p>
+            <p class="desc">Designed and developed a fast WordPress site that presents AC, furnace, HVAC and plumbing services clearly.</p>
             <p class="links"><a href="https://www.superduperservices.com/" target="_blank" rel="noopener">superduperservices.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="wordpress">
-          <div class="thumb" data-img="csrasitework" data-fallback="CSRA Site Work and Septic"></div>
-          <div class="body">
+        <article class="proj" data-cat="wordpress">
+          <button class="proj-shot" type="button" aria-label="Open CSRA Site Work and Septic details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>csrasiteworkandseptic.com</span></span>
+            <span class="thumb" data-img="csrasitework" data-fallback="CSRA Site Work and Septic"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · Elementor</p>
             <h3>CSRA Site Work and Septic</h3>
-            <p>Designed and developed a fast WordPress site that presents septic pumping, inspections, repair and drain cleaning clearly.</p>
+            <p class="desc">Designed and developed a fast WordPress site that presents septic pumping, inspections, repair and drain cleaning clearly.</p>
             <p class="links"><a href="https://csrasiteworkandseptic.com/" target="_blank" rel="noopener">csrasiteworkandseptic.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="wordpress">
-          <div class="thumb" data-img="kingsqueens" data-fallback="Kings Queens Roofing"></div>
-          <div class="body">
+        <article class="proj" data-cat="wordpress">
+          <button class="proj-shot" type="button" aria-label="Open Kings Queens Roofing details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>kingsqueensroofingny.com</span></span>
+            <span class="thumb" data-img="kingsqueens" data-fallback="Kings Queens Roofing"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · Elementor</p>
             <h3>Kings Queens Roofing</h3>
-            <p>Designed and built this WordPress site for a Brooklyn roofing contractor, then optimized its speed and performance.</p>
+            <p class="desc">Designed and built this WordPress site for a Brooklyn roofing contractor, then optimized its speed and performance.</p>
             <p class="links"><a href="https://kingsqueensroofingny.com/" target="_blank" rel="noopener">kingsqueensroofingny.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="wordpress">
-          <div class="thumb" data-img="clearway" data-fallback="Clearway Exteriors"></div>
-          <div class="body">
+        <article class="proj" data-cat="wordpress">
+          <button class="proj-shot" type="button" aria-label="Open Clearway Exteriors details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>clrwy.com</span></span>
+            <span class="thumb" data-img="clearway" data-fallback="Clearway Exteriors"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · Elementor</p>
             <h3>Clearway Exteriors</h3>
-            <p>Designed and developed a fast WordPress site that presents roofing, siding, window and storm damage services clearly.</p>
+            <p class="desc">Designed and developed a fast WordPress site that presents roofing, siding, window and storm damage services clearly.</p>
             <p class="links"><a href="https://clrwy.com/" target="_blank" rel="noopener">clrwy.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="wordpress">
-          <div class="thumb" data-img="monktech" data-fallback="Monk Technologies"></div>
-          <div class="body">
+        <article class="proj" data-cat="wordpress">
+          <button class="proj-shot" type="button" aria-label="Open Monk Technologies details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>monktechnologies.net</span></span>
+            <span class="thumb" data-img="monktech" data-fallback="Monk Technologies"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · Elementor</p>
             <h3>Monk Technologies</h3>
-            <p>Designed and built this WordPress site for a Noida technology company, then optimized its speed and performance.</p>
+            <p class="desc">Designed and built this WordPress site for a Noida technology company, then optimized its speed and performance.</p>
             <p class="links"><a href="https://monktechnologies.net/" target="_blank" rel="noopener">monktechnologies.net ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="wordpress">
-          <div class="thumb" data-img="xdctowing" data-fallback="XDC Towing"></div>
-          <div class="body">
+        <article class="proj" data-cat="wordpress">
+          <button class="proj-shot" type="button" aria-label="Open XDC Towing details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>xdctowingnyc.com</span></span>
+            <span class="thumb" data-img="xdctowing" data-fallback="XDC Towing"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · Elementor</p>
             <h3>XDC Towing</h3>
-            <p>Designed and built this WordPress site for a New York towing company, then optimized its speed and performance.</p>
+            <p class="desc">Designed and built this WordPress site for a New York towing company, then optimized its speed and performance.</p>
             <p class="links"><a href="https://xdctowingnyc.com/" target="_blank" rel="noopener">xdctowingnyc.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="wordpress">
-          <div class="thumb" data-img="pripsh" data-fallback="Pripsh"></div>
-          <div class="body">
+        <article class="proj" data-cat="wordpress">
+          <button class="proj-shot" type="button" aria-label="Open Pripsh details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>pripsh.com</span></span>
+            <span class="thumb" data-img="pripsh" data-fallback="Pripsh"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress</p>
             <h3>Pripsh</h3>
-            <p>Designed and built this WordPress site for a digital agency, then optimized its speed and performance.</p>
+            <p class="desc">Designed and built this WordPress site for a digital agency, then optimized its speed and performance.</p>
             <p class="links"><a href="https://www.pripsh.com/" target="_blank" rel="noopener">pripsh.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="wordpress">
-          <div class="thumb" data-img="xaca" data-fallback="Company Redesign"></div>
-          <div class="body">
+        <article class="proj" data-cat="wordpress">
+          <button class="proj-shot" type="button" aria-label="Open Xaca company site details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>xaca technologies</span></span>
+            <span class="thumb" data-img="xaca" data-fallback="Company Redesign"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">Elementor · Webflow · Node.js</p>
             <h3>Xaca company site &amp; client builds</h3>
-            <p>Company website redesigned in Elementor, and three client sites built from scratch, responsive and cross-browser.</p>
+            <p class="desc">Company website redesigned in Elementor, and three client sites built from scratch, responsive and cross-browser.</p>
           </div>
         </article>
 
-        <article class="work" data-cat="custom-themes">
-          <div class="thumb" data-img="legalblow" data-fallback="LegalBlow Pro"></div>
-          <div class="body">
+        <article class="proj" data-cat="custom-themes">
+          <button class="proj-shot" type="button" aria-label="Open LegalBlow Pro details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>spiraclethemes.com</span></span>
+            <span class="thumb" data-img="legalblow" data-fallback="LegalBlow Pro"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · Custom theme</p>
             <h3>LegalBlow Pro</h3>
-            <p>Pro add-on for the LegalBlow WordPress theme for law firm websites, adding typography controls, a homepage slider, WooCommerce readiness and premium demos.</p>
+            <p class="desc">Pro add-on for the LegalBlow WordPress theme for law firm websites, adding typography controls, a homepage slider, WooCommerce readiness and premium demos.</p>
             <p class="links"><a href="https://spiraclethemes.com/legalblow-pro-addons/" target="_blank" rel="noopener">spiraclethemes.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="custom-themes">
-          <div class="thumb" data-img="airterminalsguide" data-fallback="Air Terminals Guide"></div>
-          <div class="body">
+        <article class="proj" data-cat="custom-themes">
+          <button class="proj-shot" type="button" aria-label="Open Air Terminals Guide details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>airterminalsguide.com</span></span>
+            <span class="thumb" data-img="airterminalsguide" data-fallback="Air Terminals Guide"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · PHP</p>
             <h3>Air Terminals Guide</h3>
-            <p>Airport and terminal guide with search, terminal maps, check-in directions, security wait times and airline counter locations.</p>
+            <p class="desc">Airport and terminal guide with search, terminal maps, check-in directions, security wait times and airline counter locations.</p>
             <p class="links"><a href="https://www.airterminalsguide.com/" target="_blank" rel="noopener">airterminalsguide.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="custom-themes">
-          <div class="thumb" data-img="airterminalscounter" data-fallback="Air Terminals Counter"></div>
-          <div class="body">
+        <article class="proj" data-cat="custom-themes">
+          <button class="proj-shot" type="button" aria-label="Open Air Terminals Counter details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>airterminalscounter.com</span></span>
+            <span class="thumb" data-img="airterminalscounter" data-fallback="Air Terminals Counter"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · PHP</p>
             <h3>Air Terminals Counter</h3>
-            <p>Travel information site with search, airline terminal pages, airport navigation guides and a blog.</p>
+            <p class="desc">Travel information site with search, airline terminal pages, airport navigation guides and a blog.</p>
             <p class="links"><a href="https://www.airterminalscounter.com/" target="_blank" rel="noopener">airterminalscounter.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="custom-themes">
-          <div class="thumb" data-img="airportsinsights" data-fallback="Airports Insights"></div>
-          <div class="body">
+        <article class="proj" data-cat="custom-themes">
+          <button class="proj-shot" type="button" aria-label="Open Airports Insights details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>airports insights</span></span>
+            <span class="thumb" data-img="airportsinsights" data-fallback="Airports Insights"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · PHP</p>
             <h3>Airports Insights</h3>
-            <p>Global airport guide with search, airport and airline terminal pages, plus quick links for wait times, check-in, maps and hotels.</p>
+            <p class="desc">Global airport guide with search, airport and airline terminal pages, plus quick links for wait times, check-in, maps and hotels.</p>
           </div>
         </article>
 
-        <article class="work" data-cat="custom-themes">
-          <div class="thumb" data-img="usaairport" data-fallback="USA Airport"></div>
-          <div class="body">
+        <article class="proj" data-cat="custom-themes">
+          <button class="proj-shot" type="button" aria-label="Open USA Airport details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>usa-airport.com</span></span>
+            <span class="thumb" data-img="usaairport" data-fallback="USA Airport"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · PHP</p>
             <h3>USA Airport</h3>
-            <p>Directory of US airports and terminals with search, plus check-in, baggage, parking, transit, dining and airport map guides.</p>
+            <p class="desc">Directory of US airports and terminals with search, plus check-in, baggage, parking, transit, dining and airport map guides.</p>
             <p class="links"><a href="https://www.usa-airport.com/" target="_blank" rel="noopener">usa-airport.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="custom-themes">
-          <div class="thumb" data-img="webookdestinations" data-fallback="Webook Destinations"></div>
-          <div class="body">
+        <article class="proj" data-cat="custom-themes">
+          <button class="proj-shot" type="button" aria-label="Open Webook Destinations details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>webookdestinations.com</span></span>
+            <span class="thumb" data-img="webookdestinations" data-fallback="Webook Destinations"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · PHP</p>
             <h3>Webook Destinations</h3>
-            <p>Airline information site with airline search, booking and office details, airport terminal pages and an interactive globe.</p>
+            <p class="desc">Airline information site with airline search, booking and office details, airport terminal pages and an interactive globe.</p>
             <p class="links"><a href="https://webookdestinations.com/" target="_blank" rel="noopener">webookdestinations.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="custom-themes">
-          <div class="thumb" data-img="globalairhq" data-fallback="GlobalAirHQ"></div>
-          <div class="body">
+        <article class="proj" data-cat="custom-themes">
+          <button class="proj-shot" type="button" aria-label="Open GlobalAirHQ details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>globalairhq.com</span></span>
+            <span class="thumb" data-img="globalairhq" data-fallback="GlobalAirHQ"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · PHP</p>
             <h3>GlobalAirHQ</h3>
-            <p>Worldwide directory of airline offices and headquarters, with airline and city search, contact details and airport terminal pages.</p>
+            <p class="desc">Worldwide directory of airline offices and headquarters, with airline and city search, contact details and airport terminal pages.</p>
             <p class="links"><a href="https://www.globalairhq.com/" target="_blank" rel="noopener">globalairhq.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="custom-themes">
-          <div class="thumb" data-img="flyairlineairports" data-fallback="FlyAirlineAirports"></div>
-          <div class="body">
+        <article class="proj" data-cat="custom-themes">
+          <button class="proj-shot" type="button" aria-label="Open FlyAirlineAirports details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>flyairlineairports.com</span></span>
+            <span class="thumb" data-img="flyairlineairports" data-fallback="FlyAirlineAirports"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · Custom theme</p>
             <h3>FlyAirlineAirports</h3>
-            <p>Airport and airline guide on a custom theme, with search, popular airports, terminals, check-in, baggage, parking and lounge details.</p>
+            <p class="desc">Airport and airline guide on a custom theme, with search, popular airports, terminals, check-in, baggage, parking and lounge details.</p>
             <p class="links"><a href="https://www.flyairlineairports.com/" target="_blank" rel="noopener">flyairlineairports.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="custom-themes">
-          <div class="thumb" data-img="terminalscounter" data-fallback="Terminals Counter"></div>
-          <div class="body">
+        <article class="proj" data-cat="custom-themes">
+          <button class="proj-shot" type="button" aria-label="Open Terminals Counter details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>terminalscounter.com</span></span>
+            <span class="thumb" data-img="terminalscounter" data-fallback="Terminals Counter"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · PHP</p>
             <h3>Terminals Counter</h3>
-            <p>Airport terminal information site with search, airline terminal pages, gates, facilities, parking, lounges and transport details.</p>
+            <p class="desc">Airport terminal information site with search, airline terminal pages, gates, facilities, parking, lounges and transport details.</p>
             <p class="links"><a href="https://www.terminalscounter.com/" target="_blank" rel="noopener">terminalscounter.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="custom-themes">
-          <div class="thumb" data-img="terminalcounter" data-fallback="TerminalCounter"></div>
-          <div class="body">
+        <article class="proj" data-cat="custom-themes">
+          <button class="proj-shot" type="button" aria-label="Open TerminalCounter details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>terminalcounter.com</span></span>
+            <span class="thumb" data-img="terminalcounter" data-fallback="TerminalCounter"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">WordPress · PHP</p>
             <h3>TerminalCounter</h3>
-            <p>All-in-one airport guide with airport search, airports grouped by country, airline terminal pages, arrivals, departures and travel tips.</p>
+            <p class="desc">All-in-one airport guide with airport search, airports grouped by country, airline terminal pages, arrivals, departures and travel tips.</p>
             <p class="links"><a href="https://terminalcounter.com/" target="_blank" rel="noopener">terminalcounter.com ↗</a></p>
           </div>
         </article>
 
-        <article class="work" data-cat="automation">
-          <div class="thumb" data-img="n8n" data-fallback="n8n Workflow"></div>
-          <div class="body">
+        <article class="proj" data-cat="automation">
+          <button class="proj-shot" type="button" aria-label="Open Social post automation details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>n8n workflow</span></span>
+            <span class="thumb" data-img="n8n" data-fallback="n8n Workflow"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">n8n · AI</p>
             <h3>Social post automation</h3>
-            <p>An n8n workflow that generates social media posts and schedules them, replacing a manual weekly task.</p>
+            <p class="desc">An n8n workflow that generates social media posts and schedules them, replacing a manual weekly task.</p>
           </div>
         </article>
 
-        <article class="work" data-cat="automation">
-          <div class="thumb" data-img="ghl" data-fallback="GoHighLevel"></div>
-          <div class="body">
+        <article class="proj" data-cat="automation">
+          <button class="proj-shot" type="button" aria-label="Open GoHighLevel templates &amp; workflows details">
+            <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>gohighlevel</span></span>
+            <span class="thumb" data-img="ghl" data-fallback="GoHighLevel"></span></span>
+          </button>
+          <div class="proj-body">
             <p class="stack">GoHighLevel</p>
             <h3>GoHighLevel templates &amp; workflows</h3>
-            <p>Templates, campaigns and workflows built so the team can follow and manage them without help.</p>
+            <p class="desc">Templates, campaigns and workflows built so the team can follow and manage them without help.</p>
           </div>
         </article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="panel">
-      <header class="head"><p class="eyebrow">contact</p><h2>Let's connect</h2></header>
-      <p class="lede-sm">You can connect with me on any of the details below. Email or LinkedIn is the quickest way to reach me about a project.</p>
+  <!-- ============ BEYOND WORK ============ -->
+  <section class="section" id="beyond">
+    <div class="wrap">
+      <header class="sec-head sec-head-row reveal">
+        <div>
+          <p class="eyebrow"><span>05</span> Beyond work</p>
+          <h2>When I'm <em>offline.</em></h2>
+        </div>
+        <p class="sec-note">Tap a card to flip it.</p>
+      </header>
 
-      <ul class="channels">
-        <li>
-          <span class="ch-label">Email</span>
-          <a class="ch-value" id="c-email" href="mailto:himanshupharswan67@gmail.com">himanshupharswan67<wbr>@gmail.com</a>
-          <button type="button" class="copy" data-copy="c-email">Copy</button>
-        </li>
-        <li>
-          <span class="ch-label">Email</span>
-          <a class="ch-value" id="c-email-2" href="mailto:himanshusingh2k1@gmail.com">himanshusingh2k1<wbr>@gmail.com</a>
-          <button type="button" class="copy" data-copy="c-email-2">Copy</button>
-        </li>
-        <li>
-          <span class="ch-label">WhatsApp</span>
-          <a class="ch-value" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Himanshu%2C%20I%20want%20to%20discuss%20a%20Project%20with%20you" target="_blank" rel="noopener">Chat on WhatsApp&nbsp;↗</a>
-          <a class="ch-icon" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Himanshu%2C%20I%20want%20to%20discuss%20a%20Project%20with%20you" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          </a>
-        </li>
-        <li>
-          <span class="ch-label">LinkedIn</span>
-          <a class="ch-value" href="https://www.linkedin.com/in/himanshu-singh-web-developer/" target="_blank" rel="noopener">himanshu-singh-web-developer&nbsp;↗</a>
-        </li>
-        <li>
-          <span class="ch-label">Based in</span>
-          <span class="ch-value">Dehradun, Uttarakhand, India</span>
-        </li>
-      </ul>
-    </section>
+      <div class="hobbies">
+        <button type="button" class="hobby reveal" aria-label="Motorcycle riding: open roads on two wheels">
+          <span class="hobby-in">
+            <span class="hobby-front">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="10" cy="32" r="7"/><circle cx="38" cy="32" r="7"/><path d="M10 32l9-12h10l9 12M19 20l-3-5h-4M29 20l4-6h4M22 26h8"/></svg>
+              <b>Motorcycle riding</b>
+            </span>
+            <span class="hobby-back">Open roads on two wheels</span>
+          </span>
+        </button>
+        <button type="button" class="hobby reveal" aria-label="Puzzles: solving the Rubik's Cube">
+          <span class="hobby-in">
+            <span class="hobby-front">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 42 14 24 24 6 14Z M6 14v20l18 10V24M42 14v20L24 44"/><path class="thin" d="M12 17.3l18-10M18 20.7l18-10M12 10.7l18 10M18 7.3l18 10M12 17.3v20M18 20.7v20M6 20.7l18 10M6 27.3l18 10M30 20.7v20M36 17.3v20M24 30.7l18-10M24 37.3l18-10"/></svg>
+              <b>Puzzles</b>
+            </span>
+            <span class="hobby-back">Solving the Rubik's Cube</span>
+          </span>
+        </button>
+        <button type="button" class="hobby reveal" aria-label="Itihasa epics: reading the Mahabharata and Ramayana">
+          <span class="hobby-in">
+            <span class="hobby-front">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12C19 8 12 7 5 8v28c7-1 14 0 19 4 5-4 12-5 19-4V8c-7-1-14 0-19 4Zm0 0v28"/></svg>
+              <b>Itihasa epics</b>
+            </span>
+            <span class="hobby-back">Reading the Mahabharata &amp; Ramayana</span>
+          </span>
+        </button>
+        <button type="button" class="hobby reveal" aria-label="Physical workouts: staying strong and active">
+          <span class="hobby-in">
+            <span class="hobby-front">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h40M9 16v16M14 12v24M34 12v24M39 16v16"/></svg>
+              <b>Physical workouts</b>
+            </span>
+            <span class="hobby-back">Staying strong and active</span>
+          </span>
+        </button>
+        <button type="button" class="hobby reveal" aria-label="Mountain trekking: long trails and high views">
+          <span class="hobby-in">
+            <span class="hobby-front">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M3 40 18 16l8 12 6-8 13 20Z"/><path d="M18 16l4 7-4-2-3 3"/><circle cx="36" cy="10" r="4"/></svg>
+              <b>Mountain trekking</b>
+            </span>
+            <span class="hobby-back">Long trails and high views</span>
+          </span>
+        </button>
+        <button type="button" class="hobby reveal" aria-label="Movies and anime: great stories on screen">
+          <span class="hobby-in">
+            <span class="hobby-front">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="16" width="36" height="24" rx="3"/><path d="M6 16l4-8h32l-4 8M18 8l-4 8M28 8l-4 8M38 8l-4 8"/><path d="M21 23v10l8-5Z"/></svg>
+              <b>Movies &amp; anime</b>
+            </span>
+            <span class="hobby-back">Great stories on screen</span>
+          </span>
+        </button>
+        <button type="button" class="hobby reveal" aria-label="Learning new tech: new skills through online courses">
+          <span class="hobby-in">
+            <span class="hobby-front">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="10" width="30" height="20" rx="2"/><path d="M4 36h40l-3 4H7Z"/><path d="M17 20l7-3.5 7 3.5-7 3.5Z"/></svg>
+              <b>Learning new tech</b>
+            </span>
+            <span class="hobby-back">New skills through online courses</span>
+          </span>
+        </button>
+        <button type="button" class="hobby reveal" aria-label="Tech and auto news: electronics, plus trending bikes and cars">
+          <span class="hobby-in">
+            <span class="hobby-front">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="8" width="38" height="32" rx="3"/><path d="M11 15h14M11 22h26M11 28h26M11 34h18"/><rect x="30" y="12" width="7" height="6" rx="1"/></svg>
+              <b>Tech &amp; auto news</b>
+            </span>
+            <span class="hobby-back">Electronics, plus trending bikes &amp; cars</span>
+          </span>
+        </button>
+        <button type="button" class="hobby hobby-win reveal" aria-label="Football: 1st place at Graphic Era University, 2024">
+          <span class="hobby-in">
+            <span class="hobby-front">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M24 16l7 5-3 8h-8l-3-8ZM24 16V6M31 21l9-3M28 29l5 8M20 29l-5 8M17 21l-9-3"/></svg>
+              <b>Football</b>
+            </span>
+            <span class="hobby-back">1st place at Graphic Era University, 2024 🏆</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
 
-    <footer class="foot">© <span id="year">2026</span> Himanshu Singh</footer>
-  </main>
-</div>
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow reveal"><span>06</span> Contact</p>
+      <h2 class="contact-title reveal">
+        <span class="split">Let's build</span><br>
+        <span class="split">something</span> <span class="outline">good.</span>
+      </h2>
 
-<!-- FLOATING WHATSAPP BUTTON (phones only, set in css/style.css under .fab) -->
-<div class="fab">
-  <a class="fab-wa" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Himanshu%2C%20I%20want%20to%20discuss%20a%20Project%20with%20you" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-  </a>
-</div>
-<!--BODY-END-->
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <p class="contact-lede">You can connect with me on any of the details below. Email or LinkedIn is the quickest way to reach me about a project.</p>
+
+          <button type="button" class="big-email magnetic" data-copy="himanshupharswan67@gmail.com">
+            <span class="big-email-text">himanshupharswan67<wbr>@gmail.com</span>
+            <span class="big-email-tag">Click to copy</span>
+          </button>
+
+          <ul class="channels">
+            <li><span>Email</span><a href="mailto:himanshusingh2k1@gmail.com">himanshusingh2k1@gmail.com</a><button type="button" class="copy" data-copy="himanshusingh2k1@gmail.com">Copy</button></li>
+            <li><span>WhatsApp</span><a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Himanshu%2C%20I%20want%20to%20discuss%20a%20Project%20with%20you" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/himanshu-singh-web-developer/" target="_blank" rel="noopener">himanshu-singh-web-developer ↗</a></li>
+            <li><span>Based in</span><p>Dehradun, Uttarakhand, India</p></li>
+          </ul>
+        </div>
+
+        <!-- Quick message: nothing is stored on a server. It opens the visitor's email app or WhatsApp with the message filled in. -->
+        <form class="quick reveal" id="quick-form" novalidate>
+          <p class="quick-title">Quick message</p>
+          <fieldset class="topics">
+            <legend>What do you need?</legend>
+            <label><input type="radio" name="topic" value="a new website" checked><span>New website</span></label>
+            <label><input type="radio" name="topic" value="a website redesign"><span>Redesign</span></label>
+            <label><input type="radio" name="topic" value="custom PHP / WordPress work"><span>Custom PHP / WP</span></label>
+            <label><input type="radio" name="topic" value="SEO and speed"><span>SEO &amp; speed</span></label>
+            <label><input type="radio" name="topic" value="automation (n8n / GoHighLevel)"><span>Automation</span></label>
+            <label><input type="radio" name="topic" value="something else"><span>Something else</span></label>
+          </fieldset>
+          <label class="field"><span>Your name</span><input type="text" name="name" autocomplete="name" required></label>
+          <label class="field"><span>Message</span><textarea name="message" rows="4" required></textarea></label>
+          <p class="form-error" role="alert" hidden>Please add your name and a short message.</p>
+          <div class="quick-actions">
+            <button type="submit" class="btn btn-accent" data-via="email">Send by email</button>
+            <button type="submit" class="btn btn-ghost" data-via="whatsapp">Send on WhatsApp</button>
+          </div>
+          <p class="quick-note">Opens your email app or WhatsApp with the message filled in.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year">2026</span> Himanshu Singh. Built by hand with HTML, CSS &amp; JavaScript.</p>
+    <p class="footer-tip">Tip: press <kbd>Ctrl</kbd> <kbd>K</kbd> to jump anywhere.</p>
+    <a class="to-top" href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<!-- PROJECT VIEWER -->
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+  <div class="viewer-card">
+    <button class="icon-btn viewer-close" type="button" data-close aria-label="Close">✕</button>
+    <div class="viewer-media"></div>
+    <div class="viewer-info">
+      <p class="stack" id="viewer-stack"></p>
+      <h3 id="viewer-title"></h3>
+      <p id="viewer-desc"></p>
+      <p class="links" id="viewer-links"></p>
+      <div class="viewer-nav">
+        <button type="button" class="btn btn-ghost btn-sm" data-step="-1">← Previous</button>
+        <span id="viewer-count"></span>
+        <button type="button" class="btn btn-ghost btn-sm" data-step="1">Next →</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<!-- QUICK MENU (Ctrl/Cmd + K) -->
+<dialog class="palette" id="palette" aria-label="Quick menu">
+  <div class="palette-card">
+    <div class="palette-search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.96 12.05l4.25 4.24-1.42 1.42-4.24-4.25A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+      <input type="text" id="palette-input" placeholder="Jump to a section, project or action…" aria-label="Search" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="palette-list">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="palette-list" id="palette-list" role="listbox"></ul>
+  </div>
+</dialog>
+
+<div class="toast" role="status" aria-live="polite"></div>
+
+<!-- FLOATING WHATSAPP BUTTON (phones only) -->
+<a class="fab" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Himanshu%2C%20I%20want%20to%20discuss%20a%20Project%20with%20you" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.5-5.26c0-5.45 4.43-9.88 9.88-9.88 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88m8.41-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.9-11.9a11.82 11.82 0 0 0-3.49-8.4Z"/></svg>
+</a>
+
 <script src="js/config.js"></script>
 <script src="js/main.js"></script>
 </body>

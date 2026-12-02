@@ -14,11 +14,11 @@ Use this guide whenever you want to change something or something isn't working.
 4. [Images (Google Drive, Unsplash, local)](#4-images)
 5. [Your profile photo](#5-your-profile-photo)
 6. [Resume / Download CV button](#6-resume--download-cv-button)
-7. [Editing text: about, experience, skills, education](#7-editing-text)
+7. [Editing text](#7-editing-text)
 8. [Projects: add, remove, filter](#8-projects)
-9. [Contact details](#9-contact-details)
-10. [Colours, fonts and dark mode](#10-colours-fonts-and-dark-mode)
-11. [Putting the site online (hosting)](#11-putting-the-site-online)
+9. [Contact details and the quick message form](#9-contact-details-and-the-quick-message-form)
+10. [Colours, fonts, themes and animations](#10-colours-fonts-themes-and-animations)
+11. [Putting the site online](#11-putting-the-site-online)
 12. [Troubleshooting](#12-troubleshooting)
 13. [Quick checklist after every change](#13-quick-checklist-after-every-change)
 14. [Credits and licences](#14-credits-and-licences)
@@ -28,72 +28,40 @@ Use this guide whenever you want to change something or something isn't working.
 ## 1. Folder structure
 
 ```
-index.html                        All page text: profile card, About, Resume, Work, Contact
+index.html                        All page text: hero, About, Services, Experience, Work, Beyond work, Contact
 README.md                         Short overview shown on GitHub
 docs/
   GUIDE.md                        This guide
 css/
-  style.css                       Design: colours, fonts, spacing, mobile layout
+  style.css                       Design: colours, fonts, spacing, animations, mobile layout
 js/
   config.js                       IMAGES and RESUME link: the file you'll edit most
-  main.js                         Behaviour (typing effect, filters, dark mode, copy buttons, image loading)
+  main.js                         Behaviour (intro, dot field, filters, project viewer, quick menu, form, themes)
 assets/
   HimanshuSingh_WebDeveloper.pdf  Resume opened by "Download CV"
-  og-image.png                    Preview picture shown when the link is shared (1200x630)
-  img/                            Website screenshots and backup images (full list in section 4e)
-    bullstreetedge-site.webp      Screenshots: one WebP file for each website project
-    qualityroofs.webp
-    superduper.webp
-    csrasitework.webp
-    kingsqueens.webp
-    clearway.webp
-    monktech.webp
-    xdctowing.webp
-    pripsh.webp
-    legalblow.webp
-    airterminalsguide.webp
-    airterminalscounter.webp
-    airportsinsights.webp
-    usaairport.webp
-    webookdestinations.webp
-    globalairhq.webp
-    flyairlineairports.webp
-    terminalscounter.webp
-    terminalcounter.webp
-    xaca-logo.webp                Xaca Technologies logo
-    <name>.jpg                    A JPG copy of each screenshot above: the backup if the WebP fails
-    bullstreetedge.jpg            Backups for BullStreetEdge and the Unsplash photos
-    wpthemes.jpg
-    n8n.jpg
-    ghl.jpg
+  og-image.png                    Picture shown when the link is shared (1200 × 630)
+  favicon.svg / favicon.png       Browser tab icon
+  img/                            Project screenshots (WebP + JPG backups)
 ```
-
-**Keep this structure.** If you rename or move `css/`, `js/` or `assets/`, the page loses its styling, images or resume.
 
 ---
 
 ## 2. Preview the site on your computer
 
-- **Quickest:** double-click `index.html`. It opens in your browser.
-- **Better (matches a real server):** in VS Code, install the *Live Server* extension, right-click `index.html` and choose **Open with Live Server**. The page reloads every time you save a file.
+Double-click `index.html`. It opens in your browser and everything works, including images, filters and the quick menu.
+
+If you prefer a local server (closer to how the live site behaves), open a terminal in the folder and run `python -m http.server 8000`, then visit http://localhost:8000.
 
 ---
 
 ## 3. Which file do I edit?
 
-| I want to change… | Edit this | Where |
-|---|---|---|
-| A project image or my photo | `js/config.js` | `images: { ... }` |
-| The resume PDF | `js/config.js` or replace the PDF | `resume:` / `assets/` |
-| My name, role, intro text | `index.html` | profile card at the top, About section |
-| Experience, internships, skills, education | `index.html` | `<!-- RESUME -->` section |
-| Projects (text, links, categories) | `index.html` | `<!-- WORK -->` section |
-| Email, phone, LinkedIn | `index.html` | profile card icons **and** `<!-- CONTACT -->` section |
-| The words that cycle under my name | `js/main.js` | `var roles = [...]` |
-| Colours or fonts | `css/style.css` | the `:root` block at the very top |
-| Browser-tab title / Google description | `index.html` | `<title>` and `<meta name="description">` in `<head>` |
-
-Tip: in VS Code press **Ctrl + F** and search for the text you can see on the page. That takes you straight to it.
+| I want to… | Edit |
+|---|---|
+| Change an image or the resume link | `js/config.js` |
+| Change any text, job, skill, project or contact detail | `index.html` |
+| Change colours, fonts, spacing | `css/style.css` (the variables at the very top) |
+| Change the cycling roles in the hero, the quick menu, or the email/WhatsApp number used by the form | `js/main.js` |
 
 ---
 
@@ -219,18 +187,18 @@ The site crops images to fit, so keep the important part near the centre.
 
 ## 5. Your profile photo
 
-Until you add one, the card shows an **"HS."** monogram.
+Until you add one, the About section shows an **"HS"** monogram in a lime-to-violet circle, with your titles spinning around it.
 
 1. Upload a square photo to Google Drive and share it (see 4a).
 2. Paste the link into `profile: ""` in `js/config.js`.
 
-On phones the photo shows as a circle next to your name. On larger screens it fills the top of the card.
+The photo is cropped to a circle, so keep your face near the centre.
 
 ---
 
 ## 6. Resume / Download CV button
 
-By default the button opens `assets/HimanshuSingh_WebDeveloper.pdf`.
+By default the button (in the hero and in the quick menu) opens `assets/HimanshuSingh_WebDeveloper.pdf`.
 
 - **Replace the file:** overwrite that PDF with your new one, keeping **exactly the same filename**.
 - **Or use Drive:** upload the PDF to Drive, share it as "Anyone with the link", and paste the link into `resume:` in `js/config.js`. Visitors then see the newest version whenever you update the file in Drive (use *Manage versions* to keep the same link).
@@ -239,177 +207,111 @@ By default the button opens `assets/HimanshuSingh_WebDeveloper.pdf`.
 
 ## 7. Editing text
 
-All text lives in `index.html`. Each section starts with a comment you can search for:
+All text lives in `index.html`. Each section starts with a comment like `<!-- ============ ABOUT ============ -->`, so search for the section name.
 
-- `<!-- ============ PROFILE CARD ============ -->`: name, tagline, the three facts (Experience / Live sites / Freelance), buttons, social icons
-- `<!-- ABOUT -->`: intro paragraphs, the four numbers (50+, 45+, 450+, 60%), "What I do" cards
-- `<!-- RESUME -->`: experience timeline, internships, skills, education, certifications, hobbies ("Beyond work")
-- `<!-- WORK -->`: projects
-- `<!-- CONTACT -->`: contact cards
+### Hero (top of the page)
+- The status pill ("Available for freelance · Dehradun, India") is the `<p class="status">` line. The time next to it fills in automatically in Indian Standard Time.
+- The intro sentence is `<p class="hero-lede">`.
+- The cycling roles ("Web Developer", "WordPress Developer"…) are in `js/main.js`: search for `var roles`.
 
-### Add a new job to Experience
+### About (the tiles)
+- The two intro paragraphs are in `<article class="tile tile-intro">`.
+- The four numbers count up when they scroll into view. To change one, edit **both** `data-to` (the number) and the text inside, for example `<b class="count" data-to="60" data-suffix="+">60+</b>`.
+- "Right now" and "Based in" are the `tile-now` and `tile-place` tiles.
 
-Copy one whole `<li> ... </li>` block inside `<ol class="timeline">` and paste it **at the top** of the list (newest first):
+### Services
+Each service is one `<li class="svc">` with a number, a title, a sentence and a short code tag. Copy a whole `<li>…</li>` to add one.
 
-```html
-<li>
-  <div class="when">Jan 2027 – Present</div>
-  <div class="what">
-    <h3>Job Title</h3>
-    <p class="org"><a href="https://company.com/" target="_blank" rel="noopener">Company Name</a> · Full-time, onsite</p>
-    <ul>
-      <li>What you did.</li>
-      <li>Another thing you did.</li>
-    </ul>
-  </div>
-</li>
-```
+### Experience
+Each job is one `<li class="job">`. The job that starts open has `class="job reveal open"` and `aria-expanded="true"` on its button; the others start closed. To add a job, copy a whole `<li class="job reveal">…</li>` block and change the date, title, company and bullet points.
 
-When you add a job, also update the matching role in your PDF resume so the two match.
-
-### Internships / contract rows
-
-```html
-<li><span>Role · <a href="https://company.com/" target="_blank" rel="noopener">Company</a></span><em>Remote</em><time>Sep – Dec 2025</time></li>
-```
+Internships, Education and Certifications are the three cards in `<aside class="side-col">`. Each entry is one `<li>` with `<b>` (title), `<span>` (place) and `<time>` (dates).
 
 ### Skills
+Each tool is an `<li data-s="…">` in `<ul class="skill-cloud">`. The `data-s` value says which category button lights it up:
 
-Each skill is an `<i>` tag inside its group. Add `<i>Laravel</i>` to add one, or delete a tag to remove it.
+`lang` Languages & web · `back` Frameworks & backend · `cms` CMS & builders · `seo` SEO & performance · `int` Integrations · `auto` Automation & AI · `test` Testing · `design` Design & tools
 
-### Hobbies ("Beyond work")
-
-Each hobby is a `<button class="hobby">` inside `<div class="hobbies">` in the `<!-- RESUME -->` section. Change the text in its `<b>` and `<span>` tags. The icons are small drawings inside each button, so they load no extra files. Their colours and animations are in `css/style.css` under `/* hobbies */`. The tap effect and the 3D Rubik's Cube are in `js/main.js`.
-
-### The cycling roles under your name
-
-In `js/main.js`:
-
-```js
-var roles = ["Web Developer", "WordPress Developer", "PHP Developer", "Elementor Expert", "Automation Builder"];
-```
-
-Also update the first one inside `index.html` (`<span id="typed">Web Developer</span>`), which is what shows before the animation starts.
+### Beyond work (flip cards)
+Each hobby is one `<button class="hobby">`. The front shows the icon and the `<b>` title; `<span class="hobby-back">` is the text on the back. Update the `aria-label` too, so screen readers read the right thing.
 
 ### Special characters
-
-In HTML, write `&amp;` for **&**, `&lt;` for **<** and `&gt;` for **>**. Apostrophes and normal punctuation are fine as they are.
+Write `&amp;` for `&`, `&lt;` for `<` and `&gt;` for `>` in the HTML.
 
 ---
 
 ## 8. Projects
 
-Each project is one `<article class="work">` block inside `<!-- WORK -->`:
+Each project in the Work section is one block:
 
 ```html
-<article class="work" data-cat="wordpress integration">
-  <div class="thumb" data-img="newproject" data-fallback="Project Name"></div>
-  <div class="body">
-    <p class="stack">WordPress · Elementor</p>
-    <h3>Project Name</h3>
-    <p>One or two sentences on what you built and why it mattered.</p>
-    <p class="links"><a href="https://example.com" target="_blank" rel="noopener">example.com ↗</a></p>
+<article class="proj" data-cat="wordpress">
+  <button class="proj-shot" type="button" aria-label="Open Pripsh details">
+    <span class="win"><span class="win-bar"><i></i><i></i><i></i><span>pripsh.com</span></span>
+    <span class="thumb" data-img="pripsh" data-fallback="Pripsh"></span></span>
+  </button>
+  <div class="proj-body">
+    <p class="stack">WordPress</p>
+    <h3>Pripsh</h3>
+    <p class="desc">Designed and built this WordPress site…</p>
+    <p class="links"><a href="https://www.pripsh.com/" target="_blank" rel="noopener">pripsh.com ↗</a></p>
   </div>
 </article>
 ```
 
-### Add a project
+- `data-cat`: which filter shows it (`wordpress`, `custom-themes`, `integration`, `automation`). Use two with a space, e.g. `data-cat="wordpress integration"`.
+- `data-img`: the image name in `js/config.js`. `data-fallback`: text on the placeholder.
+- The text in the `win-bar` `<span>` is the address shown in the little browser bar.
+- Remove the `<p class="links">` line if there is no public link.
 
-1. Copy an existing `<article class="work"> ... </article>` block and paste it where you want it in the grid.
-2. Change the text. Delete the `<p class="links">` line if there's no public link.
-3. Give `data-img` a **new, unique name**, e.g. `data-img="newproject"`.
-4. In `js/config.js`, add a line for that name inside `images: { }`:
-   `newproject: "https://drive.google.com/file/d/.../view",`
-   (Put a comma after the previous line.)
-5. `data-fallback` is the text shown on the placeholder tile if there's no image.
+Clicking a screenshot opens the **project viewer** (bigger image, description, links, Previous/Next, arrow keys). It reads everything from the card, so there's nothing else to update. Projects also appear in the **quick menu** automatically.
+
+### Add a project
+1. Copy a whole `<article class="proj" …>…</article>` block and paste it where you want it.
+2. Change the text, `data-cat`, `data-img`, and the window-bar address.
+3. Add a line for the new `data-img` name in `js/config.js`.
 
 ### Remove a project
+Delete its whole `<article>` block. The filter counts update by themselves.
 
-Delete its whole `<article class="work"> ... </article>` block. You can leave its line in `config.js` or delete it.
+### The big first card
+The first project has `class="proj proj-feature"`, which makes it twice as wide on large screens. Move `proj-feature` to another project to feature that one instead.
 
-### Filter buttons (All / WordPress / Custom Themes / Integrations / Automation)
-
-`data-cat` controls which filters show the project. Use one or more of `wordpress`, `custom-themes`, `integration` and `automation`, separated by spaces. Every project also shows under **All**.
-
-To add a new filter, e.g. "Shopify":
-1. Add a button after the **Automation** button:
-   `<button type="button" data-filter="shopify">Shopify</button>`
-2. Add `shopify` to the `data-cat` of the projects that belong to it.
-
-"All" is first in the row and selected when the page loads (it has `class="on"`).
-
-Each button has a small icon, which is an `<svg>` inside the button in `index.html`. Its colour is set in `css/style.css`, for example `.filters [data-filter="wordpress"] svg { fill: #21759b; }`. A new button without an icon still works, so the icon is optional.
-
-### Sticky heading and filters on phones
-
-On screens up to 760 px wide (and at least 500 px tall), the filter buttons stick below the top bar while the visitor scrolls through the Work section, then scroll away when the section ends. The "Selected projects" heading slides up behind the top bar, so only the filters stay on screen.
-
-The buttons wrap onto rows, so every filter is visible without scrolling sideways: two rows on most phones (360 px wide and up) and three on very small ones (320 px). If you add a new filter, check that the stuck rows don't cover too much of a phone screen. The button size is set by the `.work-bar .filters button` rule in `css/style.css`.
-
-On phones held sideways (less than 500 px tall), the filters don't stick, because they would cover too much of the short screen. They're grouped in `<div class="work-bar">` in `index.html`, and the styles are under the `.work-bar` rules in `css/style.css`. Picking a filter while scrolled down the list returns to its first card, which is handled in the project filters part of `js/main.js`.
+### Filter buttons
+They are in `<div class="filters">`. The number next to each one is counted automatically. To add a filter, add a button with a new `data-filter="name"` and use the same name in some projects' `data-cat`.
 
 ---
 
-## 9. Contact details
+## 9. Contact details and the quick message form
 
-Your main email and LinkedIn appear in **two places** in `index.html`, so update both:
+Contact details are in the Contact section of `index.html` (plus the LinkedIn, WhatsApp and email icons in the hero). The big email line copies the address when clicked; its `data-copy` attribute holds the text it copies.
 
-1. **Profile card icons:** search for `aria-label="LinkedIn"` and `mailto:`.
-2. **Contact section:** search for `<!-- CONTACT -->`.
+**WhatsApp** links use `https://wa.me/91XXXXXXXXXX?text=…`. To change the number, search `index.html` and `js/main.js` for `91XXXXXXXXXX` and replace every one (country code first, no `+` or spaces).
 
-The second email (`himanshusingh2k1@gmail.com`) and WhatsApp appear only in the Contact section. The site has no call links, so your phone number isn't shown as text.
+**Quick message form:** nothing is sent to a server. When a visitor presses *Send by email* or *Send on WhatsApp*, their email app or WhatsApp opens with the message filled in, ready to send. The address and number it uses are at the top of `js/main.js` (`EMAIL` and `WHATSAPP`).
 
-If you add a call link again, use the international format without spaces: `tel:+91XXXXXXXXXX`.
-
-### WhatsApp
-
-WhatsApp has **three links**, so change all of them: the number and icon on the WhatsApp card, and the floating button. Search for `wa.me`:
-
-```
-https://wa.me/91XXXXXXXXXX?text=Hi%20Himanshu%2C%20I%20want%20to%20discuss%20a%20Project%20with%20you
-```
-
-- **Number:** country code and number, with no `+` or spaces.
-- **Message:** the text after `?text=`, which appears ready to send. Write `%20` for a space and `%2C` for a comma.
-
-### Floating call and WhatsApp buttons
-
-On screens up to 760 px wide, two round buttons stay at the bottom right, with WhatsApp above Call. They're in `<div class="fab">` near the end of `index.html`, so a new phone number needs updating there too. The colours and size are under the `.fab` rules in `css/style.css`.
-
-The **Copy** buttons copy whatever text is shown on the card, so they update by themselves when you change the text.
-
-The site has no contact form, so there's no email server or spam to deal with. Visitors reach you directly by email, phone, WhatsApp or LinkedIn.
+**Floating WhatsApp button (phones only):** the green round button. It hides while the hero or the Contact section is on screen.
 
 ---
 
-## 10. Colours, fonts and dark mode
+## 10. Colours, fonts, themes and animations
 
-Open `css/style.css`. The first block, `:root { ... }`, holds every colour and font:
+All colours are variables at the top of `css/style.css`:
 
-| Token | What it controls |
+| Variable | Used for |
 |---|---|
-| `--accent` | Orange buttons, dots and markers |
-| `--accent-ink` | Orange text (darker, so it's readable on white) |
-| `--bg` | Page background |
-| `--surface` | Card background |
-| `--ink` | Main text |
-| `--muted` | Secondary text |
-| `--line` | Borders |
+| `--accent` | Lime fills: buttons, highlights, the "Right now" tile |
+| `--accent-text` | Accent used as text (darker green in light mode, so it stays readable) |
+| `--violet` | The violet glow and gradients |
+| `--bg`, `--card`, `--text`, `--muted`, `--line` | Background, cards, text, grey text, borders |
 
-The same tokens appear **twice more** below it, for dark mode (once under `@media (prefers-color-scheme: dark)` and once under `:root[data-theme="dark"]`). If you change a colour, change it in the dark blocks too, using a lighter or brighter shade there.
+The first block is the **dark theme** (the default). The `:root[data-theme="light"]` block below it is the **light theme**. Change both when you change a colour. Visitors switch with the moon/sun button, and their choice is remembered.
 
-**Contact icon colours** are set directly in `style.css` and stay the same in light and dark mode. Search for the value to change it:
+**Fonts** are Syne (headings), Manrope (text) and DM Mono (labels), loaded from Google Fonts in `index.html`. To change them, replace that `<link>` and the three `--f-…` variables.
 
-| Icon | Colour | Rule in `style.css` |
-|---|---|---|
-| LinkedIn | `#0a66c2` | `.social a[aria-label="LinkedIn"]` |
-| Email | `#ea4335` | `.social a[aria-label="Email"]` |
-| Phone | `#34a853` | `.social a[aria-label="Phone"]` |
-| WhatsApp | `#25d366` | `.ch-icon` |
+**Animations** (intro counter, letter reveal, dot field, scroll reveals, counters, custom cursor) switch off automatically for visitors who have "reduce motion" turned on in their system settings. The intro counter plays once per visit.
 
-**Fonts** come from Google Fonts (Bricolage Grotesque for headings, Instrument Sans for text, JetBrains Mono for small code-style labels). To swap one, change the `<link ... fonts.googleapis.com ...>` line in `index.html` and the `--f-display`, `--f-body` or `--f-mono` value in `style.css`.
-
-**Dark mode:** the site follows the visitor's device setting automatically. The moon button in the top bar switches it manually, and the choice is remembered in that browser. A short script in the `<head>` of `index.html` applies the remembered choice before the page is drawn, so the other theme never flashes on load.
+**Quick menu:** press **Ctrl + K** (⌘ K on Mac) or **/** to open it. Its entries are built in `js/main.js` (search for `var commands`); projects are added to it automatically.
 
 ---
 
@@ -417,31 +319,23 @@ The same tokens appear **twice more** below it, for dark mode (once under `@medi
 
 Upload **the contents of this folder**, with `index.html` at the top level and not inside another folder.
 
-### Option A: Netlify (free, easiest)
+### Option A: GitHub Pages (current setup)
+This repository is published with GitHub Pages at https://himanshupharswan.github.io/Portfolio-Himanshu-Singh/. Every push to the `main` branch updates the live site within a minute or two.
+
+To set it up in another repository: **Settings** → **Pages** → *Source*: **Deploy from a branch** → branch `main`, folder `/ (root)` → **Save**.
+
+### Option B: Netlify (free)
 1. Go to https://app.netlify.com/drop
 2. Drag the whole site folder onto the page.
 3. You get a live link in a few seconds. Add your own domain later under *Domain management*.
-4. To update: drag the folder again on the site's **Deploys** page.
-
-### Option B: GitHub Pages (free)
-1. Create a new public repository and upload all the files (keep the folders).
-2. Repository **Settings** → **Pages** → *Source*: **Deploy from a branch** → branch `main`, folder `/ (root)` → **Save**.
-3. The site appears at `https://<username>.github.io/<repo>/` within a minute or two.
 
 ### Option C: Hostinger / cPanel / any shared hosting
 1. Open **File Manager** and go to `public_html` (or your domain's folder).
-2. Upload `Himanshu-Singh-Portfolio.zip` and **Extract** it there.
+2. Upload a zip of this folder and **Extract** it there.
 3. Check that `index.html` sits directly inside `public_html`, not in a subfolder.
 
-### Option D: Vercel
-Import the folder or GitHub repo at https://vercel.com/new. Choose framework **Other**. No build command is needed.
-
-### After it's live: link preview
-When someone shares your link on LinkedIn, WhatsApp or X, they show `assets/og-image.png`. Some of these apps only accept a full web address, so once you know your site's address:
-1. In `index.html`, find the comment that starts with `Share preview`.
-2. Change both `assets/og-image.png` values (`og:image` and `twitter:image`) to the full address, for example `https://your-domain.com/assets/og-image.png`.
-3. Add the two lines shown in that comment (`canonical` and `og:url`) with your address.
-4. Check the result with LinkedIn's Post Inspector (https://www.linkedin.com/post-inspector/).
+### Link preview and moving to your own domain
+When someone shares your link on LinkedIn, WhatsApp or X, they show `assets/og-image.png`. These tags need the full address. If the site moves to another domain, open `index.html`, find the comment that starts with `Share preview`, and replace `https://himanshupharswan.github.io/Portfolio-Himanshu-Singh/` in the four lines below it. Check the result with LinkedIn's Post Inspector (https://www.linkedin.com/post-inspector/).
 
 ---
 
@@ -462,7 +356,7 @@ The link may have been removed. Pick another photo and copy its image address (s
 ### The whole page looks unstyled (plain text, no colours)
 `css/style.css` isn't being found. Check that the `css` folder was uploaded next to `index.html` and that the name is lowercase.
 
-### Nothing moves: no typing effect, filters don't work, no images
+### Nothing moves: no intro, filters don't work, no images
 `js/main.js` or `js/config.js` has an error or wasn't uploaded.
 - Press **F12** → **Console** tab. A red error shows the file and line number.
 - The usual cause is a **missing comma or quote** in `config.js` after editing. Every image line except the last needs a comma at the end.
@@ -484,8 +378,11 @@ Your browser is showing a cached copy. Press **Ctrl + F5** (Windows) or **Cmd + 
 ### Fonts look different
 Google Fonts didn't load (offline, or blocked on a network). The site falls back to the system font automatically. Nothing is broken.
 
-### The section highlight in the top bar is slightly off
-It updates as you scroll. If you add a much taller section, it still works. No change needed.
+### The quick menu doesn't open with Ctrl + K
+Some browsers or extensions use Ctrl + K themselves. Use the search button in the top bar, or press **/** instead.
+
+### The project viewer or quick menu looks unstyled
+They use the `<dialog>` element, which all current browsers support. Update the browser if it's several years old.
 
 ---
 
@@ -494,17 +391,17 @@ It updates as you scroll. If you add a much taller section, it still works. No c
 - [ ] Saved the file
 - [ ] Hard-refreshed the page (Ctrl + F5)
 - [ ] Checked on a phone-size screen (F12 → phone icon)
-- [ ] Checked dark mode (moon button)
+- [ ] Checked both themes (moon/sun button)
 - [ ] No red errors in F12 → Console
 - [ ] Links open the right pages
-- [ ] Re-uploaded **all** changed files to the host
+- [ ] Pushed or re-uploaded **all** changed files
 
 ---
 
 ## 14. Credits and licences
 
 - **Code and design:** written for this portfolio. It's yours to edit and reuse.
-- **Fonts:** Bricolage Grotesque, Instrument Sans and JetBrains Mono, via Google Fonts (SIL Open Font Licence).
+- **Fonts:** Syne, Manrope and DM Mono, via Google Fonts (SIL Open Font Licence).
 - **Project photos (Unsplash Licence, free, no credit required):**
   | Key | Photographer | Source |
   |---|---|---|
