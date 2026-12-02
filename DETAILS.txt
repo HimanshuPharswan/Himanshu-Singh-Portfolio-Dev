@@ -1,0 +1,219 @@
+HIMANSHU SINGH
+Web Developer
+Dehradun, Uttarakhand, India
+
+Experience: 3 years
+Freelance: Available
+Current status: Part-time developer, taking on freelance projects
+
+
+CONTACT
+-------
+Email: himanshupharswan67@gmail.com
+Email: himanshusingh2k1@gmail.com
+WhatsApp: +91 XXXXX XXXXX
+LinkedIn: https://www.linkedin.com/in/himanshu-singh-web-developer/
+Portfolio: https://himanshupharswan.github.io/Portfolio-Himanshu-Singh/
+
+
+ABOUT
+-----
+I'm a web developer with about three years of experience across WordPress, custom PHP, Elementor, Webflow and Node.js. I've built sites from scratch, redesigned company websites, and kept 50+ live sites updated, fast and secure.
+
+I also test across devices and browsers, report bugs to the team, and fix them. Lately that includes React apps connected to WordPress, payment gateways, API integrations, and automation in n8n and GoHighLevel.
+
+
+KEY NUMBERS
+-----------
+50+   Live websites maintained
+45+   Custom PHP sites built from scratch
+450+  Visual assets designed
+60%   Traffic growth on SEO pages
+
+
+WHAT I DO
+---------
+WordPress & Elementor: Full site builds and redesigns in Elementor, tuned for page speed and usability.
+Custom PHP & themes: Custom core-PHP WordPress themes and plugins from scratch, plus custom changes on existing sites.
+React & integrations: React apps connected to WordPress, Razorpay and Stripe payments, REST APIs and login flows.
+SEO & performance: On-page and technical SEO, site structure, Search Console, GA4 and Core Web Vitals.
+Automation: n8n workflows and GoHighLevel templates, campaigns and workflows that save manual work.
+Testing & fixes: Cross-browser and cross-device testing, clear bug reports, and the fixes that follow.
+
+
+EXPERIENCE
+----------
+Present
+Part-time developer and freelance projects
+
+Senior Designer and Developer
+Abbot Technologies (https://abbottechnologies.com/), Full-time, Dehradun (onsite)
+Feb 2026 - Apr 2026
+- Led development of 2 live websites in Elementor, tuning page speed and usability.
+- Connected a React app to WordPress, set up the Stripe payment gateway and API integrations, and built login/logout.
+- Created website designs and layouts in Figma.
+- Built GoHighLevel templates, campaigns and workflows that are simple to follow and manage.
+- Built an n8n automation that generates and schedules social media posts.
+- Tested the websites and React app on multiple devices, reported bugs and fixed them.
+
+Web Developer
+Xaca Technologies Pvt. Ltd., Full-time, Dehradun (onsite)
+Mar 2025 - Feb 2026
+- Built 45+ websites from scratch in custom PHP, focused on speed and functionality.
+- Redesigned the company website in Elementor to improve engagement and visual design.
+- Developed custom WordPress plugins and integrated the Razorpay payment gateway.
+- Built 3 client websites from scratch with Elementor, Webflow and Node.js.
+- Maintained 50+ live websites: updates, custom PHP changes, performance and security.
+- Applied on-page and technical SEO to help search rankings, and used Google Search Console to find and resolve site errors.
+- Managed website hosting and deployment, improved Core Web Vitals, and tracked site traffic with GA4.
+- Checked sites across browsers and devices, reported bugs, and fixed them.
+
+Junior Web Developer
+Spiracle Themes (https://spiraclethemes.com/), Full-time, Dehradun (onsite)
+Jan 2024 - Jan 2025
+- Built 2+ live projects with custom core-PHP WordPress themes, using Git and GitHub.
+- Designed 450+ visual assets in Canva, Microsoft Designer and Photoshop, lifting engagement by 30%.
+- Built responsive, SEO-friendly pages that contributed to a 60% increase in traffic.
+- Collaborated with the team on Shopify projects and Figma designs.
+
+
+INTERNSHIPS & CONTRACT WORK
+---------------------------
+UI/UX Intern, CyberClipper InfoTech LLP (Remote), Sep - Dec 2025
+Digital Marketing, SEO & Web Dev, AI With Ashok, UK (Remote), Dec 2024 - Jan 2025
+Python Development Intern, Future Interns (Remote), Aug - Sep 2024
+WordPress Developer Intern, Investors Forum India (Onsite), Aug - Nov 2023
+Web Development Intern, Teachnook (Remote), Sep - Nov 2022
+
+
+SKILLS
+------
+Languages & web: HTML5, CSS3, JavaScript, PHP, SQL
+Frameworks & backend: React.js, Node.js, REST APIs, MySQL, Oracle, Hosting & deployment
+CMS & builders: WordPress, Custom plugins, Elementor, Webflow, Shopify
+SEO & performance: Technical SEO, On-page SEO, Search Console, Core Web Vitals, GA4, Speed optimisation
+Integrations: Razorpay, Stripe, WordPress + React, API integration
+Automation & AI: n8n, GoHighLevel, Claude, ChatGPT, Gemini
+Testing: Cross-browser, Cross-device, Responsive, Debugging
+Design & tools: Figma, Canva, Photoshop, Git / GitHub, VS Code
+
+
+EDUCATION
+---------
+B.Tech, Computer Science and Engineering
+Graphic Era Hill University, Dehradun
+Aug 2020 - Jun 2024, CGPA 7.48/10
+
+Senior Secondary (10+2)
+Kendriya Vidyalaya, Indian Military Academy, Dehradun
+May 2020, 79.0%
+
+
+CERTIFICATIONS
+--------------
+Python Basics - Geekster & Coursera (2023)
+Advanced Cyber Security: Threats and Governance - Great Learning (2023)
+UI/UX Design - Investors Forum India (2023)
+
+
+PROJECTS
+--------
+BullStreetEdge (WordPress, React, PHP)
+Built the bullstreetedge.com website and integrated it with the React web app, working with the React development team.
+https://bullstreetedge.com | https://app.bullstreetedge.com
+
+Custom WordPress themes (PHP, HTML, CSS, JavaScript)
+Several themes written from scratch in core PHP, covering both the front end and the back end, versioned on GitHub.
+
+Quality Roofs & Exteriors (WordPress, Elementor)
+Designed and built this WordPress site for a Delaware roofing contractor, then optimized its speed and performance.
+https://qualityroofsandexteriors.com/
+
+Super Duper Heating & Cooling (WordPress, Elementor)
+Designed and developed a fast WordPress site that presents AC, furnace, HVAC and plumbing services clearly.
+https://www.superduperservices.com/
+
+CSRA Site Work and Septic (WordPress, Elementor)
+Designed and developed a fast WordPress site that presents septic pumping, inspections, repair and drain cleaning clearly.
+https://csrasiteworkandseptic.com/
+
+Kings Queens Roofing (WordPress, Elementor)
+Designed and built this WordPress site for a Brooklyn roofing contractor, then optimized its speed and performance.
+https://kingsqueensroofingny.com/
+
+Clearway Exteriors (WordPress, Elementor)
+Designed and developed a fast WordPress site that presents roofing, siding, window and storm damage services clearly.
+https://clrwy.com/
+
+Monk Technologies (WordPress, Elementor)
+Designed and built this WordPress site for a Noida technology company, then optimized its speed and performance.
+https://monktechnologies.net/
+
+XDC Towing (WordPress, Elementor)
+Designed and built this WordPress site for a New York towing company, then optimized its speed and performance.
+https://xdctowingnyc.com/
+
+Pripsh (WordPress)
+Designed and built this WordPress site for a digital agency, then optimized its speed and performance.
+https://www.pripsh.com/
+
+Xaca company site & client builds (Elementor, Webflow, Node.js)
+Company website redesigned in Elementor, and three client sites built from scratch, responsive and cross-browser.
+
+LegalBlow Pro (WordPress, Custom theme)
+Pro add-on for the LegalBlow WordPress theme for law firm websites, adding typography controls, a homepage slider, WooCommerce readiness and premium demos.
+https://spiraclethemes.com/legalblow-pro-addons/
+
+Air Terminals Guide (WordPress, PHP)
+Airport and terminal guide with search, terminal maps, check-in directions, security wait times and airline counter locations.
+https://www.airterminalsguide.com/
+
+Air Terminals Counter (WordPress, PHP)
+Travel information site with search, airline terminal pages, airport navigation guides and a blog.
+https://www.airterminalscounter.com/
+
+Airports Insights (WordPress, PHP)
+Global airport guide with search, airport and airline terminal pages, plus quick links for wait times, check-in, maps and hotels.
+
+USA Airport (WordPress, PHP)
+Directory of US airports and terminals with search, plus check-in, baggage, parking, transit, dining and airport map guides.
+https://www.usa-airport.com/
+
+Webook Destinations (WordPress, PHP)
+Airline information site with airline search, booking and office details, airport terminal pages and an interactive globe.
+https://webookdestinations.com/
+
+GlobalAirHQ (WordPress, PHP)
+Worldwide directory of airline offices and headquarters, with airline and city search, contact details and airport terminal pages.
+https://www.globalairhq.com/
+
+FlyAirlineAirports (WordPress, Custom theme)
+Airport and airline guide on a custom theme, with search, popular airports, terminals, check-in, baggage, parking and lounge details.
+https://www.flyairlineairports.com/
+
+Terminals Counter (WordPress, PHP)
+Airport terminal information site with search, airline terminal pages, gates, facilities, parking, lounges and transport details.
+https://www.terminalscounter.com/
+
+TerminalCounter (WordPress, PHP)
+All-in-one airport guide with airport search, airports grouped by country, airline terminal pages, arrivals, departures and travel tips.
+https://terminalcounter.com/
+
+Social post automation (n8n, AI)
+An n8n workflow that generates social media posts and schedules them, replacing a manual weekly task.
+
+GoHighLevel templates & workflows (GoHighLevel)
+Templates, campaigns and workflows built so the team can follow and manage them without help.
+
+
+BEYOND WORK
+-----------
+Motorcycle riding - Open roads on two wheels
+Puzzles - Solving the Rubik's Cube
+Itihasa epics - Reading the Mahabharata & Ramayana
+Physical workouts - Staying strong and active
+Mountain trekking - Long trails and high views
+Movies & anime - Great stories on screen
+Learning new tech - New skills through online courses
+Tech & auto news - Electronics, plus trending bikes & cars
+Football - 1st place at Graphic Era University, 2024
