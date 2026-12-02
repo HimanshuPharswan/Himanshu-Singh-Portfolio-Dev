@@ -1,0 +1,68 @@
+HIMANSHU SINGH - EXPERIENCE
+Web Developer, Dehradun, India
+About 3 years of experience
+
+
+WORK EXPERIENCE
+---------------
+
+Present
+Part-time developer and freelance projects
+- Currently working as a part-time developer and taking on freelance projects.
+
+
+Senior Designer and Developer
+Abbot Technologies, Full-time, Dehradun (onsite)
+Feb 2026 - Apr 2026
+- Led development of 2 live websites in Elementor, tuning page speed and usability.
+- Connected a React app to WordPress, set up the Stripe payment gateway and API integrations, and built login/logout.
+- Created website designs and layouts in Figma.
+- Built GoHighLevel templates, campaigns and workflows that are simple to follow and manage.
+- Built an n8n automation that generates and schedules social media posts.
+- Tested the websites and React app on multiple devices, reported bugs and fixed them.
+
+
+Web Developer
+Xaca Technologies Pvt. Ltd., Full-time, Dehradun (onsite)
+Mar 2025 - Feb 2026
+- Built 45+ websites from scratch in custom PHP, focused on speed and functionality.
+- Redesigned the company website in Elementor to improve engagement and visual design.
+- Developed custom WordPress plugins and integrated the Razorpay payment gateway.
+- Built 3 client websites from scratch with Elementor, Webflow and Node.js.
+- Maintained 50+ live websites: updates, custom PHP changes, performance and security.
+- Applied on-page and technical SEO to help search rankings, and used Google Search Console to find and resolve site errors.
+- Managed website hosting and deployment, improved Core Web Vitals, and tracked site traffic with GA4.
+- Checked sites across browsers and devices, reported bugs, and fixed them.
+
+
+Junior Web Developer
+Spiracle Themes, Full-time, Dehradun (onsite)
+Jan 2024 - Jan 2025
+- Built 2+ live projects with custom core-PHP WordPress themes, using Git and GitHub.
+- Designed 450+ visual assets in Canva, Microsoft Designer and Photoshop, lifting engagement by 30%.
+- Built responsive, SEO-friendly pages that contributed to a 60% increase in traffic.
+- Collaborated with the team on Shopify projects and Figma designs.
+
+
+INTERNSHIPS & CONTRACT WORK
+---------------------------
+
+UI/UX Intern
+CyberClipper InfoTech LLP, Remote
+Sep 2025 - Dec 2025
+
+Digital Marketing, SEO & Web Development
+AI With Ashok (UK), Remote
+Dec 2024 - Jan 2025
+
+Python Development Intern
+Future Interns, Remote
+Aug 2024 - Sep 2024
+
+WordPress Developer Intern
+Investors Forum India, Onsite
+Aug 2023 - Nov 2023
+
+Web Development Intern
+Teachnook, Remote
+Sep 2022 - Nov 2022
