@@ -1,5 +1,5 @@
 /* =====================================================================
-   SITE CONFIG — the only file you need to touch to change images.
+   SITE CONFIG — images and the resume link.
 
    HOW TO ADD / CHANGE AN IMAGE FROM GOOGLE DRIVE
    1. Upload the image to Google Drive.
@@ -11,13 +11,13 @@
    Right-click the image in Drive > File information > Manage versions >
    Upload new version. The link stays the same, so the site picks up the new image.
 
-   Project images are screenshots and files in assets/img/, plus a few free
+   Project images are screenshots and files in public/assets/img/, plus a few free
    Unsplash photos (Unsplash License). Replace any of them whenever you like.
    If a link ever fails to load, the site falls back to the matching
-   starter image in assets/img/ (e.g. assets/img/n8n.jpg).
+   starter image in public/assets/img/ (e.g. public/assets/img/n8n.jpg).
    ===================================================================== */
 
-window.SITE_CONFIG = {
+const SITE_CONFIG = {
   // Resume shown by the "Download CV" button.
   // Keep the local file, or paste a Drive link to your resume PDF instead.
   resume: "assets/HimanshuSingh_WebDeveloper.pdf",
@@ -51,3 +51,5 @@ window.SITE_CONFIG = {
     onlinereservation:   "assets/img/onlinereservation.webp"  // Online Reservation Services website screenshot
   }
 };
+
+export default SITE_CONFIG;

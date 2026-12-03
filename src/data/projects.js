@@ -8,11 +8,11 @@
      stack     Tools used
      desc      One or two sentences
      links     [["label", "https://..."], ...]   ([] = no public link)
-     featured  true = also shown in the big sideways-scrolling showcase
+     featured  true = also shown as a large card in "Selected work"
 
    Order here = order on the site. Add, remove or reorder freely.
    ===================================================================== */
-window.PROJECTS = [
+const PROJECTS = [
   { name: "BullStreetEdge", img: "bullstreetedge", cat: "integration", stack: "WordPress · React · PHP", featured: true,
     desc: "Built the bullstreetedge.com website and connected it to the React web app, working alongside the React development team.",
     links: [["bullstreetedge.com", "https://bullstreetedge.com"], ["app.bullstreetedge.com", "https://app.bullstreetedge.com"]] },
@@ -113,3 +113,5 @@ window.PROJECTS = [
     desc: "Templates, campaigns and workflows built so the team can follow and manage them without help.",
     links: [] }
 ];
+
+export default PROJECTS;
