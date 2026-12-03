@@ -3,6 +3,7 @@ import { Loader, Cursor, Header, Toast } from "./components/Chrome.jsx";
 import { Hero, Stats, Archive, Profile, Contact, Footer } from "./components/Sections.jsx";
 import Work from "./components/Work.jsx";
 import Hobbies from "./components/Hobbies.jsx";
+import WaveField from "./components/WaveField.jsx";
 
 // Header highlights these sections; some share a nav item.
 const SPY = ["top", "work", "archive", "about", "services", "experience", "toolbox", "offclock", "contact"];
@@ -56,6 +57,7 @@ export default function App() {
     <>
       <a className="skip" href="#main">Skip to content</a>
       <Loader onDone={onReady} />
+      <WaveField />
       <Cursor />
       <Header active={NAV_OF[section] || section} />
       <main id="main">

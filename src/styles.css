@@ -61,6 +61,16 @@ ul, ol { padding: 0; list-style: none; }
 .hint-touch { display: none; }
 main, .foot { position: relative; z-index: 3; }
 
+/* wave field background (WaveField.jsx): fixed behind everything, fades by scroll */
+.field { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; opacity: 1; }
+.field-glow {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(60% 45% at 50% 58%, rgba(120, 110, 255, .16), transparent 70%),
+    radial-gradient(40% 30% at 80% 20%, rgba(255, 110, 180, .08), transparent 70%);
+}
+.no-gl .field { display: none; }
+
 /* glass panel; the border glow follows the pointer (--mx/--my set on hover) */
 .glass {
   position: relative; isolation: isolate;
