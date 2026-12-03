@@ -3,7 +3,7 @@
 
    Each project:
      name      Title shown on the site
-     img       Image name from js/config.js (images: { ... })
+     img       Image name from src/data/config.js (images: { ... })
      cat       Filter: "wordpress", "custom-themes", "integration" or "automation"
      stack     Tools used
      desc      One or two sentences
