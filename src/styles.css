@@ -351,6 +351,23 @@ main, .foot { position: relative; z-index: 3; }
 .kit-row { display: grid; grid-template-columns: 200px 1fr; gap: 20px; align-items: start; padding: 18px 0; border-bottom: 1px solid var(--line); }
 .kit-row h3 { font: 500 15px/1.4 var(--f-body); padding-top: 6px; }
 
+/* 10. Off the clock --------------------------------------------------- */
+.offclock { padding: clamp(100px, 14vh, 160px) var(--pad) 40px; }
+.bento { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.hob { display: flex; flex-direction: column; justify-content: space-between; gap: 34px; min-height: 200px; padding: 24px; transition: transform .5s var(--ease); }
+.hob:hover { transform: translateY(-4px); }
+.hob-icon { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: rgba(143, 243, 255, .08); border: 1px solid rgba(143, 243, 255, .18); color: var(--ice); transition: transform .5s var(--ease), background .3s; }
+.hob:hover .hob-icon { transform: rotate(-8deg) scale(1.06); background: rgba(143, 243, 255, .16); }
+.hob-icon svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.hob h3 { font: 600 19px/1.2 var(--f-display); letter-spacing: -.02em; }
+.hob p { margin-top: 6px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.hob-big { grid-column: span 2; grid-row: span 2; justify-content: flex-end; gap: 26px; background: radial-gradient(120% 90% at 85% 0%, rgba(255, 210, 122, .28), transparent 55%), linear-gradient(160deg, rgba(40, 34, 30, .85), rgba(12, 12, 20, .9)); border-color: rgba(255, 210, 122, .3); }
+.hob-big .hob-icon { width: 88px; height: 88px; border-radius: 24px; color: var(--gold); background: rgba(255, 210, 122, .1); border-color: rgba(255, 210, 122, .35); }
+.hob-big .hob-icon svg { width: 46px; height: 46px; }
+.hob-big h3 { font-size: clamp(34px, 3.4vw, 54px); letter-spacing: -.04em; }
+.hob-big p { font-size: 17px; }
+.hob-badge { margin: 0 0 12px !important; font: 500 12px/1 var(--f-mono) !important; letter-spacing: .14em; text-transform: uppercase; color: var(--gold) !important; }
+
 /* 11. Contact & footer ------------------------------------------------ */
 .contact { position: relative; min-height: 100vh; min-height: 100svh; padding: clamp(120px, 18vh, 200px) var(--pad) 80px; display: flex; flex-direction: column; justify-content: center; gap: 36px; }
 .contact > * { position: relative; max-width: var(--max); }
@@ -393,6 +410,8 @@ main, .foot { position: relative; z-index: 3; }
   .work-item { grid-template-columns: 1fr; gap: 24px; }
   .work-item.flip .work-frame { order: 0; }
   .work-frame:hover { transform: none; }
+  .bento { grid-template-columns: repeat(2, 1fr); }
+  .hob-big { grid-row: auto; min-height: 260px; }
   .t-row { grid-template-columns: 36px 1fr auto; grid-template-areas: "n name cat" ". stack stack" ". link link"; gap: 10px 14px; }
   .t-n { grid-area: n; } .t-name { grid-area: name; } .t-cat { grid-area: cat; } .t-stack { grid-area: stack; } .t-link { grid-area: link; }
 }
@@ -422,6 +441,10 @@ main, .foot { position: relative; z-index: 3; }
   .frame-bar { height: 30px; padding: 0 10px; gap: 5px; }
   .frame-bar > i { width: 8px; height: 8px; }
   .frame-url { font-size: 11px; margin-left: 8px; }
+  .bento { grid-template-columns: 1fr; gap: 10px; }
+  .hob-big { grid-column: auto; }
+  .hob:not(.hob-big) { flex-direction: row; justify-content: flex-start; align-items: center; gap: 18px; min-height: 0; padding: 18px; }
+  .hob:not(.hob-big) .hob-icon { flex: none; }
   .foot { flex-direction: column; }
 }
 @media (max-height: 720px) {

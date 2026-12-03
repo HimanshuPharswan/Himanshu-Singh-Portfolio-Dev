@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Loader, Cursor, Header, Toast } from "./components/Chrome.jsx";
 import { Hero, Stats, Archive, Profile, Contact, Footer } from "./components/Sections.jsx";
 import Work from "./components/Work.jsx";
+import Hobbies from "./components/Hobbies.jsx";
 
 // Header highlights these sections; some share a nav item.
 const SPY = ["top", "work", "archive", "about", "services", "experience", "toolbox", "offclock", "contact"];
@@ -63,6 +64,7 @@ export default function App() {
         <Work />
         <Archive />
         <Profile active={section} />
+        <Hobbies />
         <Contact onCopy={say} />
       </main>
       <Footer />
