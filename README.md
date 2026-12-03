@@ -12,7 +12,7 @@ My personal portfolio. I'm a web developer in Dehradun, India, working mainly wi
 - **About:** bento tiles with count-up stats and a spinning badge
 - **Services:** six services in rows that fill with colour on hover
 - **Experience:** an expandable timeline that fills as you scroll, plus internships, education, certifications and a skills map you can filter by category
-- **Work:** 23 projects in browser-window cards that tilt toward the cursor, with filters and a full-screen project viewer
+- **Work:** 25 projects in browser-window cards that tilt toward the cursor, with filters and a full-screen project viewer
 - **Beyond work:** flip cards for hobbies
 - **Contact:** one-click email copy, plus a quick message form that opens email or WhatsApp with the message filled in
 

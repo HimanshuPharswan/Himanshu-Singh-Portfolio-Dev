@@ -46,6 +46,8 @@ window.SITE_CONFIG = {
     globalairhq:         "assets/img/globalairhq.webp",   // GlobalAirHQ website screenshot
     flyairlineairports:  "assets/img/flyairlineairports.webp",   // FlyAirlineAirports website screenshot
     terminalscounter:    "assets/img/terminalscounter.webp",   // Terminals Counter website screenshot
-    terminalcounter:     "assets/img/terminalcounter.webp"    // TerminalCounter website screenshot
+    terminalcounter:     "assets/img/terminalcounter.webp",   // TerminalCounter website screenshot
+    airlineairport:      "assets/img/airlineairport.webp",   // Airline Airport website screenshot
+    onlinereservation:   "assets/img/onlinereservation.webp"  // Online Reservation Services website screenshot
   }
 };

@@ -129,7 +129,7 @@ So a broken link never shows a broken-image icon. You'll just see the backup ins
 
 This list shows which image each project card uses. The **Image** column is the value set in `js/config.js`. Once the site is online, the full address of a local image is your site's address followed by its path, for example `https://your-site.com/assets/img/clearway.webp`.
 
-**Website screenshots** (homepages captured on 5 Nov 2026, and on 19 Nov 2026 for the last six rows, so they won't update if a site changes):
+**Website screenshots** (homepages captured on 5 Nov 2026, on 19 Nov 2026 for Air Terminals Guide through TerminalCounter, and on 3 Dec 2026 for the last two rows, so they won't update if a site changes):
 
 | Project | Name in `config.js` | Image | Screenshot of |
 |---|---|---|---|
@@ -152,6 +152,8 @@ This list shows which image each project card uses. The **Image** column is the 
 | FlyAirlineAirports | `flyairlineairports` | `assets/img/flyairlineairports.webp` | https://www.flyairlineairports.com/ |
 | Terminals Counter | `terminalscounter` | `assets/img/terminalscounter.webp` | https://www.terminalscounter.com/ |
 | TerminalCounter | `terminalcounter` | `assets/img/terminalcounter.webp` | https://terminalcounter.com/ |
+| Airline Airport | `airlineairport` | `assets/img/airlineairport.webp` | https://airline-airport.com/ |
+| Online Reservation Services | `onlinereservation` | `assets/img/onlinereservation.webp` | https://onlinereservationservices.com/ |
 
 **Xaca Technologies:** uses its logo, `assets/img/xaca-logo.webp`.
 
