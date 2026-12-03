@@ -14,6 +14,7 @@ This version is dark and immersive: a live 3D wave field of glowing dots, glass 
 - **Selected work:** six featured projects, each in a browser-style frame that shows the whole screenshot
 - **Archive:** all 25 projects in one table with filters, and a floating screenshot that follows the cursor
 - **About, services, experience, toolbox:** a sticky profile panel and section nav on the left; the about statement lights up word by word and job details expand
+- **Tools of the trade:** a glass box full of logo balls, one per language, framework or tool; drag and throw them, or click to bounce them
 - **Off the clock:** a grid of hobby tiles, led by football
 - **Contact:** the wave field returns behind a big closing line, with email, one-click copy, LinkedIn and the resume
 

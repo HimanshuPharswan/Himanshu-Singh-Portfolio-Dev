@@ -36,6 +36,7 @@ src/
     Chrome.jsx             Loader, cursor, header and menu, toast
     Sections.jsx           Hero, stats, archive, about/services/experience/toolbox, contact, footer
     Work.jsx               The "Selected work" cards
+    StackPit.jsx           "Tools of the trade": the box of logo balls
     Hobbies.jsx            The "Off the clock" grid and its icons
     WaveField.jsx          The 3D wave field behind the hero and contact (WebGL)
     ui.jsx                 Small shared pieces: icons, buttons, glass panels, counters
@@ -75,6 +76,7 @@ To check the finished build: `npm run build`, then `npm run preview`.
 | Change stats, services, jobs, toolbox or hobbies | `src/data/content.js` |
 | Change the hero, about text or contact wording | `src/components/Sections.jsx` |
 | Change the email or LinkedIn link | `src/lib.js` (`EMAIL`, `LINKEDIN`) |
+| Add or remove a logo ball in "Tools of the trade" | `src/components/StackPit.jsx` (`BALLS`) |
 | Change colours or fonts | `src/styles.css` (section 1, "Tokens") |
 
 ---

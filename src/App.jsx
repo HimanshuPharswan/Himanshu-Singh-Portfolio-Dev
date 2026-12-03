@@ -4,10 +4,11 @@ import { Hero, Stats, Archive, Profile, Contact, Footer } from "./components/Sec
 import Work from "./components/Work.jsx";
 import Hobbies from "./components/Hobbies.jsx";
 import WaveField from "./components/WaveField.jsx";
+import StackPit from "./components/StackPit.jsx";
 
 // Header highlights these sections; some share a nav item.
-const SPY = ["top", "work", "archive", "about", "services", "experience", "toolbox", "offclock", "contact"];
-const NAV_OF = { archive: "work", services: "about", toolbox: "experience" };
+const SPY = ["top", "work", "archive", "about", "services", "experience", "toolbox", "stack", "offclock", "contact"];
+const NAV_OF = { archive: "work", services: "about", toolbox: "experience", stack: "experience" };
 
 export default function App() {
   const [ready, setReady] = useState(false);
@@ -66,6 +67,7 @@ export default function App() {
         <Work />
         <Archive />
         <Profile active={section} />
+        <StackPit />
         <Hobbies />
         <Contact onCopy={say} />
       </main>
