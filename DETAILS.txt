@@ -199,6 +199,14 @@ TerminalCounter (WordPress, PHP)
 All-in-one airport guide with airport search, airports grouped by country, airline terminal pages, arrivals, departures and travel tips.
 https://terminalcounter.com/
 
+Airline Airport (WordPress, Custom theme)
+Aviation news and guide site on a custom theme, with airline, airport, route and terminal pages, a featured story layout and a live feed of the latest posts.
+https://airline-airport.com/
+
+Online Reservation Services (WordPress, Custom theme)
+Travel information hub on a custom theme, with one search across airlines, airports, hotels, Amtrak stations and car rental brands, plus airline office and terminal guides.
+https://onlinereservationservices.com/
+
 Social post automation (n8n, AI)
 An n8n workflow that generates social media posts and schedules them, replacing a manual weekly task.
 
