@@ -22,11 +22,12 @@ This is a plain HTML, CSS and JavaScript website. There's no WordPress, no datab
 ## 1. Folder structure
 
 ```
-index.html            All page text: hero, About, Services, Experience, Toolbox, hobbies, Contact
+index.html            All page text: hero, stats, About, Services, Experience, Toolbox, Playground, Contact
 css/style.css         The whole design: colours, fonts, layout, animations, phone layout
-js/projects.js        THE PROJECT LIST: every project in "Selected work" and the Index
+js/projects.js        THE PROJECT LIST: every project in "Selected work" and the Archive
 js/config.js          Image links and the resume link
-js/main.js            Behaviour: intro, cursor, scrolling effects, project list, filters, menu
+js/main.js            Behaviour: loader, cursor, scrolling effects, project cards, archive, filters, menu, playground physics
+js/gl.js              The 3D liquid scene behind the hero and contact (WebGL shader)
 assets/
   HimanshuSingh_WebDeveloper.pdf   Resume opened by "Download CV"
   og-image.png                     Picture shown when the link is shared (1200 × 630)
@@ -70,13 +71,13 @@ Every project is one entry in `js/projects.js`:
 
 | Field | What it does |
 |---|---|
-| `name` | Title on the site. In "Selected work" the last word is set in italic red. |
+| `name` | Title on the site. |
 | `img` | The image name from `js/config.js` (see below). |
 | `cat` | Filter group: `"wordpress"`, `"custom-themes"`, `"integration"` or `"automation"`. |
-| `stack` | Tools used, shown in small caps. |
-| `desc` | One or two sentences, shown in "Selected work". |
+| `stack` | Tools used, shown in a monospace font. |
+| `desc` | One or two sentences, shown on the card and in the Archive. |
 | `links` | `[["label", "https://..."]]`. The first link is where the project opens. Use `[]` for no public link. |
-| `featured` | `true` puts it in the big sideways "Selected work" section as well. Five to seven works best. |
+| `featured` | `true` also gives it a big stacking card in "Selected work". Five to seven works best. |
 
 The order in the file is the order on the site. Filter counts update by themselves, and a filter with no projects is hidden.
 
@@ -100,8 +101,6 @@ You can use:
 
 If a link fails to load, the site tries `assets/img/<name>.jpg` instead.
 
-The three hero screenshots are set directly in `index.html` (search for `hero-stack`).
-
 ---
 
 ## 6. Resume
@@ -112,13 +111,13 @@ The three hero screenshots are set directly in `index.html` (search for `hero-st
 
 ## 7. Text, experience and contact details
 
-Everything else is plain text in `index.html`, in clearly commented blocks (`HERO`, `ABOUT`, `SERVICES`, `EXPERIENCE`, `TOOLBOX`, `BEYOND WORK`, `CONTACT`).
+Everything else is plain text in `index.html`, in clearly commented blocks (`HERO`, `STATS`, `ABOUT`, `SERVICES`, `EXPERIENCE`, `TOOLBOX`, `PLAYGROUND`, `CONTACT`).
 
-- **Headline:** each `<span class="line">` is one line. Words in `<em>` are italic red.
+- **Name in the hero:** change both the text and the `data-text` value of each `<span class="scramble">`.
 - **Stats:** the number in `data-count="50"` is what the counter runs to; keep the number inside the tag the same.
-- **Jobs:** copy an `<article class="job reveal">` block. The bullet list sits inside `<details>`.
-- **Hobby stickers:** each `<div class="sticker sN">` is one card. Positions for `s1`–`s9` are in `css/style.css` (section 12).
-- **Email:** it appears in the menu, the "Say hello" circle, the contact list and the Copy button's `data-copy`. Search and replace all four.
+- **Jobs:** copy an `<li class="job reveal">` block. The full bullet list sits inside `<details>`; the chips are the `<i>` tags.
+- **Playground bubbles:** each `<li>` in `.pit-list` becomes one bubble. `data-c` sets its colour (`ice`, `violet`, `pink`, `mint` or `gold`); text after " · " shows as a small second line.
+- **Email:** it appears in the menu, the side panel, the big contact link and the Copy button's `data-copy`. Search and replace them all.
 - **Share preview:** the `og:` lines at the top of `index.html`. Update the URLs if the site moves.
 
 ---
@@ -129,13 +128,14 @@ Colours and fonts are variables at the top of `css/style.css`:
 
 | Variable | Used for |
 |---|---|
-| `--paper` | Page background |
-| `--ink` | Text and dark sections |
-| `--accent` | Vermilion highlights, buttons, cursor |
-| `--accent-ink` | Darker accent for small text (keeps it readable) |
+| `--bg` | Page background |
+| `--text`, `--muted` | Main and secondary text |
+| `--ice`, `--violet`, `--pink` | Highlights; `--grad` blends them for gradient words |
 | `--f-display`, `--f-body`, `--f-mono` | Headline, body and label fonts |
 
-Animations only run when the visitor's device allows motion. Anyone with "reduce motion" turned on gets the same content with no intro, no custom cursor and no scroll effects. The intro plays in full once per visit, and briefly after that.
+Animations only run when the visitor's device allows motion. Anyone with "reduce motion" turned on gets the same content with no loader, a still 3D frame and no scroll effects. The loader plays in full once per visit, and briefly after that.
+
+The liquid scene's colours and shapes are in `js/gl.js` (the `FRAG` shader). After changing any CSS or JS file, raise the `?v=` number on the `<link>` and `<script>` tags in `index.html` so browsers fetch the new version.
 
 ---
 

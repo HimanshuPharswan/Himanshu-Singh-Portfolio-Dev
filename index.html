@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Himanshu Singh — Web Developer, Dehradun</title>
 <meta name="description" content="Himanshu Singh builds WordPress and custom PHP websites that load fast, rank well and keep working. 3 years, 50+ live sites maintained, 45+ custom PHP builds.">
-<meta name="theme-color" content="#f1ece2">
+<meta name="theme-color" content="#05060a">
+<meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Himanshu Singh">
 <meta property="og:title" content="Himanshu Singh — Web Developer">
@@ -23,62 +24,65 @@
 <link rel="alternate icon" href="assets/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300..800&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css?v=10">
 <script>
   // Animations only run when JavaScript is on and the visitor hasn't asked for reduced motion.
   document.documentElement.classList.add("js");
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion");
   // Safety net: show the page even if a script fails to load.
-  setTimeout(function () { var r = document.documentElement; r.classList.remove("loading"); r.classList.add("ready"); }, 5000);
+  setTimeout(function () { var r = document.documentElement; r.classList.remove("loading"); r.classList.add("ready"); }, 6000);
 </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<!-- ============ INTRO LOADER ============ -->
-<div class="loader" aria-hidden="true">
-  <div class="loader-top">
-    <span>Himanshu Singh</span>
-    <span>Portfolio — 2026</span>
+<!-- ============ BOOT LOADER ============ -->
+<div class="boot" aria-hidden="true">
+  <div class="boot-log">
+    <p><span>&gt;</span> hs.portfolio v3.0</p>
+    <p><span>&gt;</span> compiling shaders<b class="ok">ok</b></p>
+    <p><span>&gt;</span> loading 25 projects<b class="ok">ok</b></p>
+    <p><span>&gt;</span> warming up the liquid<b class="ok">ok</b></p>
   </div>
-  <div class="loader-word"><span>Loading</span><em>the good stuff</em></div>
-  <div class="loader-count"><span class="loader-num">0</span><sup>%</sup></div>
-  <div class="loader-bar"><i></i></div>
+  <div class="boot-num"><span class="boot-pct">000</span></div>
+  <div class="boot-bar"><i></i></div>
 </div>
 
-<!-- custom cursor (desktop only) -->
-<div class="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
-<div class="cursor-dot" aria-hidden="true"></div>
-<!-- floating preview for the project index -->
-<div class="peek" aria-hidden="true"><div class="peek-inner"></div></div>
-<!-- scroll progress -->
-<div class="progress" aria-hidden="true"><i></i></div>
-<div class="grain" aria-hidden="true"></div>
+<!-- live WebGL scene (hero + contact) -->
+<canvas class="gl" aria-hidden="true"></canvas>
+<div class="gl-fallback" aria-hidden="true"></div>
+<div class="spot" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
 
-<!-- ============ HEADER ============ -->
-<header class="top">
-  <a class="brand" href="#top" aria-label="Himanshu Singh, back to top">
-    <span class="brand-mark">H<em>s</em></span>
-    <span class="brand-name">Himanshu Singh</span>
+<!-- cursor (mouse only) -->
+<div class="cur" aria-hidden="true"><span class="cur-label"></span></div>
+<div class="peek" aria-hidden="true"><div class="peek-in"></div></div>
+
+<!-- ============ HEADER / HUD ============ -->
+<header class="hud">
+  <a class="logo" href="#top" aria-label="Himanshu Singh, back to top">
+    <span class="logo-mark"><i></i></span>
+    <span class="logo-txt">Himanshu<b>Singh</b></span>
   </a>
-  <nav class="nav" aria-label="Sections">
-    <a href="#about" data-roll="About">About</a>
-    <a href="#services" data-roll="Services">Services</a>
-    <a href="#work" data-roll="Work">Work</a>
-    <a href="#experience" data-roll="Experience">Experience</a>
-    <a href="#contact" data-roll="Contact">Contact</a>
+  <p class="hud-clock" aria-hidden="true"><span>Dehradun</span> <time class="clock">--:--:--</time> <span>IST</span></p>
+  <nav class="hud-nav" aria-label="Sections">
+    <a href="#work"><small>01</small>Work</a>
+    <a href="#about"><small>02</small>About</a>
+    <a href="#experience"><small>03</small>Experience</a>
+    <a href="#play"><small>04</small>Playground</a>
+    <a href="#contact"><small>05</small>Contact</a>
   </nav>
-  <a class="pill pill-ink magnetic" href="#contact"><span>Let's talk</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Menu</span></button>
+  <a class="btn btn-ice hud-cta magnetic" href="#contact"><span>Let's talk</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Menu</span><i></i><i></i></button>
 </header>
 
 <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
   <nav aria-label="Menu">
-    <a href="#about"><small>01</small>About</a>
-    <a href="#services"><small>02</small>Services</a>
-    <a href="#work"><small>03</small>Work</a>
-    <a href="#experience"><small>04</small>Experience</a>
+    <a href="#work"><small>01</small>Work</a>
+    <a href="#about"><small>02</small>About</a>
+    <a href="#experience"><small>03</small>Experience</a>
+    <a href="#play"><small>04</small>Playground</a>
     <a href="#contact"><small>05</small>Contact</a>
   </nav>
   <p class="menu-foot"><a href="mailto:himanshupharswan67@gmail.com">himanshupharswan67@gmail.com</a></p>
@@ -88,349 +92,302 @@
 
   <!-- ============ HERO ============ -->
   <section class="hero" id="top">
-    <div class="hero-meta">
-      <span>Web Developer</span>
-      <span>Dehradun, India</span>
-      <span class="live"><i></i>Available for freelance</span>
+    <div class="hero-corner tl" aria-hidden="true">
+      <span>HS / Portfolio</span><span>Index 2026</span>
+    </div>
+    <div class="hero-corner tr" aria-hidden="true">
+      <span>30.3165° N</span><span>78.0322° E</span>
     </div>
 
-    <h1 class="hero-title" aria-label="Websites that load fast, rank well and keep working.">
-      <span class="line"><span>Websites that</span></span>
-      <span class="line"><span><em>load fast,</em> rank</span></span>
-      <span class="line"><span>well &amp; keep <em class="squig">working.</em></span></span>
-    </h1>
-
-    <div class="hero-foot">
-      <p class="hero-intro">I'm <b>Himanshu Singh</b>, a web developer with three years' experience building WordPress and custom PHP sites, connecting them to React apps and payment gateways, and keeping <b>50+ live websites</b> updated, fast and secure.</p>
-      <div class="hero-cta">
-        <a class="pill pill-accent magnetic" href="#work"><span>See selected work</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
-        <a class="pill pill-line magnetic" id="cv-link" href="assets/HimanshuSingh_WebDeveloper.pdf" target="_blank" rel="noopener"><span>Download CV</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+    <div class="hero-body">
+      <p class="hero-kicker"><span class="dot"></span>Available for freelance work</p>
+      <h1 class="hero-title" aria-label="Himanshu Singh">
+        <span class="ln"><span class="scramble" data-text="HIMANSHU">HIMANSHU</span></span>
+        <span class="ln ln-2"><span class="scramble outline" data-text="SINGH">SINGH</span><em class="hero-role">Web<br>developer</em></span>
+      </h1>
+      <div class="hero-foot">
+        <p class="hero-intro">I build <b>WordPress and custom PHP websites</b> that load fast, rank well and keep working, connect them to React apps and payment gateways, and keep <b>50+ live sites</b> updated, fast and secure.</p>
+        <div class="hero-cta">
+          <a class="btn btn-ice magnetic" href="#work"><span>View the work</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+          <a class="btn btn-glass magnetic" id="cv-link" href="assets/HimanshuSingh_WebDeveloper.pdf" target="_blank" rel="noopener"><span>Download CV</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+        </div>
       </div>
     </div>
 
-    <!-- stack of project screenshots that tilts with the mouse -->
-    <div class="hero-stack" aria-hidden="true">
-      <figure class="card c1" data-depth="0.6"><img src="assets/img/qualityroofs.webp" alt="" width="1200" height="750"></figure>
-      <figure class="card c2" data-depth="1"><img src="assets/img/onlinereservation.webp" alt="" width="1200" height="750"></figure>
-      <figure class="card c3" data-depth="1.5"><img src="assets/img/bullstreetedge-site.webp" alt="" width="1200" height="750"></figure>
-    </div>
-
-    <a class="badge" href="#about" aria-label="Scroll to About">
-      <svg viewBox="0 0 200 200" aria-hidden="true">
-        <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
-        <text><textPath href="#circ">Scroll to explore ✺ Open to freelance ✺ 2026 ✺ </textPath></text>
-      </svg>
-      <span class="badge-arrow"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg></span>
-    </a>
+    <div class="hero-corner bl" aria-hidden="true"><span class="hint-desk">Move your cursor · click to ripple</span><span class="hint-touch">Touch the liquid</span></div>
+    <a class="scroll-cue" href="#stats" aria-label="Scroll down"><span>Scroll</span><i></i></a>
   </section>
 
-  <!-- ============ MARQUEE ============ -->
-  <div class="band" aria-hidden="true">
-    <div class="band-track">
-      <span>WordPress</span><i>✺</i><span>Custom PHP</span><i>✺</i><span>Elementor</span><i>✺</i><span>React integrations</span><i>✺</i><span>Stripe &amp; Razorpay</span><i>✺</i><span>Technical SEO</span><i>✺</i><span>Core Web Vitals</span><i>✺</i><span>n8n</span><i>✺</i><span>GoHighLevel</span><i>✺</i>
-    </div>
-  </div>
+  <!-- ============ STATS ============ -->
+  <section class="stats" id="stats" aria-label="In numbers">
+    <ul>
+      <li class="glass reveal"><b><span data-count="3" aria-hidden="true">3</span><sup aria-hidden="true">yrs</sup></b><span><i class="sr">3 years </i>Building for the web</span></li>
+      <li class="glass reveal"><b><span data-count="50" aria-hidden="true">50</span><sup aria-hidden="true">+</sup></b><span><i class="sr">50+ </i>Live websites maintained</span></li>
+      <li class="glass reveal"><b><span data-count="45" aria-hidden="true">45</span><sup aria-hidden="true">+</sup></b><span><i class="sr">45+ </i>Custom PHP sites built</span></li>
+      <li class="glass reveal"><b><span data-count="60" aria-hidden="true">60</span><sup aria-hidden="true">%</sup></b><span><i class="sr">60% </i>Traffic growth on SEO pages</span></li>
+    </ul>
+  </section>
 
-  <!-- ============ ABOUT ============ -->
-  <section class="section about" id="about">
-    <header class="s-head">
-      <span class="s-num">(01)</span>
-      <span class="s-label">About</span>
+  <!-- ============ SELECTED WORK (stacking cards) ============ -->
+  <section class="work" id="work" aria-labelledby="work-title">
+    <header class="sec-head">
+      <p class="tag">[01] Selected work</p>
+      <h2 id="work-title" class="sec-title reveal">Things I've <span class="grad">shipped</span></h2>
+      <p class="sec-note reveal">Six builds I'm proud of, from React-connected product sites to custom-theme travel portals. Every one is live.</p>
     </header>
-
-    <p class="statement" data-scrub>I care about the part of web work most people never see: sites that stay fast, updates that don't break anything, and the SEO groundwork that helps a page get found. For three years I've built websites from scratch, redesigned company sites, and kept more than fifty of them updated, fast and secure.</p>
-
-    <div class="about-grid">
-      <p class="about-side reveal">Lately that work reaches past WordPress: React apps connected to WordPress, Stripe and Razorpay payments, REST APIs and login flows, plus automation in n8n and GoHighLevel that takes manual jobs off a team's plate. I test on real devices and browsers, write clear bug reports, and fix what I find.</p>
-      <ul class="stats">
-        <li class="reveal"><b data-count="50" aria-hidden="true">50</b><sup aria-hidden="true">+</sup><span><i class="sr">50+ </i>Live websites maintained</span></li>
-        <li class="reveal"><b data-count="45" aria-hidden="true">45</b><sup aria-hidden="true">+</sup><span><i class="sr">45+ </i>Custom PHP sites built from scratch</span></li>
-        <li class="reveal"><b data-count="450" aria-hidden="true">450</b><sup aria-hidden="true">+</sup><span><i class="sr">450+ </i>Visual assets designed</span></li>
-        <li class="reveal"><b data-count="60" aria-hidden="true">60</b><sup aria-hidden="true">%</sup><span><i class="sr">60% </i>Traffic growth on SEO pages</span></li>
-      </ul>
+    <div class="stack">
+      <!-- featured projects are added here from js/projects.js -->
     </div>
   </section>
 
-  <!-- ============ SERVICES ============ -->
-  <section class="section services" id="services">
-    <header class="s-head">
-      <span class="s-num">(02)</span>
-      <span class="s-label">Services</span>
-      <h2 class="s-title split">What I can <em>do for you</em></h2>
-    </header>
-
-    <ol class="svc">
-      <li class="svc-row reveal">
-        <span class="svc-n">01</span>
-        <h3><a class="svc-link" href="#contact">WordPress &amp; Elementor</a></h3>
-        <p>Full site builds and redesigns in Elementor, tuned for page speed and usability.</p>
-        <span class="svc-tags">WordPress · Elementor · Webflow</span>
-        <span class="svc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-      </li>
-      <li class="svc-row reveal">
-        <span class="svc-n">02</span>
-        <h3><a class="svc-link" href="#contact">Custom PHP &amp; themes</a></h3>
-        <p>Core-PHP WordPress themes and plugins from scratch, and careful changes to existing sites.</p>
-        <span class="svc-tags">PHP · MySQL · Git</span>
-        <span class="svc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-      </li>
-      <li class="svc-row reveal">
-        <span class="svc-n">03</span>
-        <h3><a class="svc-link" href="#contact">React &amp; integrations</a></h3>
-        <p>React apps connected to WordPress, Stripe and Razorpay payments, REST APIs and login flows.</p>
-        <span class="svc-tags">React · Node.js · REST</span>
-        <span class="svc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-      </li>
-      <li class="svc-row reveal">
-        <span class="svc-n">04</span>
-        <h3><a class="svc-link" href="#contact">SEO &amp; performance</a></h3>
-        <p>On-page and technical SEO, clean site structure, Search Console, GA4 and Core Web Vitals.</p>
-        <span class="svc-tags">Search Console · GA4 · CWV</span>
-        <span class="svc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-      </li>
-      <li class="svc-row reveal">
-        <span class="svc-n">05</span>
-        <h3><a class="svc-link" href="#contact">Automation</a></h3>
-        <p>n8n workflows and GoHighLevel templates, campaigns and workflows that save manual work.</p>
-        <span class="svc-tags">n8n · GoHighLevel · AI</span>
-        <span class="svc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-      </li>
-      <li class="svc-row reveal">
-        <span class="svc-n">06</span>
-        <h3><a class="svc-link" href="#contact">Testing &amp; fixes</a></h3>
-        <p>Cross-browser and cross-device testing, clear bug reports, and the fixes that follow.</p>
-        <span class="svc-tags">Responsive · Debugging</span>
-        <span class="svc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-      </li>
-    </ol>
-  </section>
-
-  <!-- ============ SELECTED WORK (pinned sideways scroll) ============ -->
-  <section class="showcase" id="work" aria-labelledby="work-title">
-    <div class="showcase-pin">
-      <header class="showcase-head">
-        <span class="s-num">(03)</span>
-        <h2 id="work-title" class="s-title">Selected <em>work</em></h2>
-        <p class="showcase-hint"><span class="showcase-count">01 / 06</span> <span class="hint-desk">Scroll to browse</span><span class="hint-touch">Swipe to browse</span></p>
-      </header>
-      <div class="showcase-track">
-        <!-- featured projects are added here from js/projects.js -->
+  <!-- ============ ARCHIVE ============ -->
+  <section class="archive" id="archive" aria-labelledby="archive-title">
+    <header class="sec-head sec-head-row">
+      <div>
+        <p class="tag">[01.b] Archive</p>
+        <h2 id="archive-title" class="sec-title reveal">Every <span class="grad">project</span></h2>
       </div>
-      <div class="showcase-bar" aria-hidden="true"><i></i></div>
-    </div>
-  </section>
-
-  <!-- ============ ALL PROJECTS INDEX ============ -->
-  <section class="section index" id="index" aria-labelledby="index-title">
-    <header class="s-head">
-      <span class="s-num">(03.b)</span>
-      <span class="s-label">Index</span>
-      <h2 id="index-title" class="s-title split">Every project, <em>one list</em></h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="on" data-filter="all" aria-pressed="true">All<sup></sup></button>
+        <button type="button" data-filter="wordpress" aria-pressed="false">WordPress<sup></sup></button>
+        <button type="button" data-filter="custom-themes" aria-pressed="false">Custom themes<sup></sup></button>
+        <button type="button" data-filter="integration" aria-pressed="false">Integrations<sup></sup></button>
+        <button type="button" data-filter="automation" aria-pressed="false">Automation<sup></sup></button>
+      </div>
     </header>
-    <div class="filters" role="group" aria-label="Filter projects">
-      <button type="button" class="on" data-filter="all" aria-pressed="true">All <sup></sup></button>
-      <button type="button" data-filter="wordpress" aria-pressed="false">WordPress <sup></sup></button>
-      <button type="button" data-filter="custom-themes" aria-pressed="false">Custom themes <sup></sup></button>
-      <button type="button" data-filter="integration" aria-pressed="false">Integrations <sup></sup></button>
-      <button type="button" data-filter="automation" aria-pressed="false">Automation <sup></sup></button>
-    </div>
     <p class="sr" id="filter-status" role="status" aria-live="polite"></p>
-    <ol class="rows">
-      <!-- rows are added here from js/projects.js -->
-    </ol>
+    <div class="table" role="table" aria-label="All projects">
+      <div class="t-head" role="row">
+        <span role="columnheader">#</span>
+        <span role="columnheader">Project</span>
+        <span role="columnheader">Type</span>
+        <span role="columnheader">Built with</span>
+        <span role="columnheader">Link</span>
+      </div>
+      <div class="t-body" role="rowgroup">
+        <!-- rows are added here from js/projects.js -->
+      </div>
+    </div>
     <noscript><p>Turn on JavaScript to see the project list, or download the CV above.</p></noscript>
   </section>
 
-  <!-- ============ EXPERIENCE ============ -->
-  <section class="section experience" id="experience">
-    <header class="s-head">
-      <span class="s-num">(04)</span>
-      <span class="s-label">Experience</span>
-      <h2 class="s-title split">Where I've <em>done the work</em></h2>
-    </header>
-
-    <div class="timeline">
-      <div class="timeline-line" aria-hidden="true"><i></i></div>
-
-      <article class="job reveal">
-        <p class="job-when">Now</p>
-        <div class="job-main">
-          <h3>Part-time developer &amp; freelance</h3>
-          <p class="job-where">Independent · Dehradun</p>
-          <p class="job-now">Working as a part-time developer and taking on freelance projects: WordPress builds, custom PHP, speed and SEO work, integrations and automation.</p>
-        </div>
-      </article>
-
-      <article class="job reveal">
-        <p class="job-when">Feb 2026 — Apr 2026</p>
-        <div class="job-main">
-          <h3>Senior Designer &amp; Developer</h3>
-          <p class="job-where"><a href="https://abbottechnologies.com/" target="_blank" rel="noopener">Abbot Technologies</a> · Full-time · Dehradun</p>
-          <details>
-            <summary><span>What I did</span><i aria-hidden="true"></i></summary>
-            <ul>
-              <li>Led development of 2 live websites in Elementor, tuning page speed and usability.</li>
-              <li>Connected a React app to WordPress, set up the Stripe payment gateway and API integrations, and built login/logout.</li>
-              <li>Created website designs and layouts in Figma.</li>
-              <li>Built GoHighLevel templates, campaigns and workflows that are simple to follow and manage.</li>
-              <li>Built an n8n automation that generates and schedules social media posts.</li>
-              <li>Tested the websites and React app on multiple devices, reported bugs and fixed them.</li>
-            </ul>
-          </details>
-        </div>
-      </article>
-
-      <article class="job reveal">
-        <p class="job-when">Mar 2025 — Feb 2026</p>
-        <div class="job-main">
-          <h3>Web Developer</h3>
-          <p class="job-where">Xaca Technologies Pvt. Ltd. · Full-time · Dehradun</p>
-          <details>
-            <summary><span>What I did</span><i aria-hidden="true"></i></summary>
-            <ul>
-              <li>Built 45+ websites from scratch in custom PHP, focused on speed and functionality.</li>
-              <li>Redesigned the company website in Elementor to improve engagement and visual design.</li>
-              <li>Developed custom WordPress plugins and integrated the Razorpay payment gateway.</li>
-              <li>Built 3 client websites from scratch with Elementor, Webflow and Node.js.</li>
-              <li>Maintained 50+ live websites: updates, custom PHP changes, performance and security.</li>
-              <li>Applied on-page and technical SEO, and used Google Search Console to find and resolve site errors.</li>
-              <li>Managed hosting and deployment, improved Core Web Vitals, and tracked traffic with GA4.</li>
-              <li>Checked sites across browsers and devices, reported bugs, and fixed them.</li>
-            </ul>
-          </details>
-        </div>
-      </article>
-
-      <article class="job reveal">
-        <p class="job-when">Jan 2024 — Jan 2025</p>
-        <div class="job-main">
-          <h3>Junior Web Developer</h3>
-          <p class="job-where"><a href="https://spiraclethemes.com/" target="_blank" rel="noopener">Spiracle Themes</a> · Full-time · Dehradun</p>
-          <details>
-            <summary><span>What I did</span><i aria-hidden="true"></i></summary>
-            <ul>
-              <li>Built 2+ live projects with custom core-PHP WordPress themes, using Git and GitHub.</li>
-              <li>Designed 450+ visual assets in Canva, Microsoft Designer and Photoshop, lifting engagement by 30%.</li>
-              <li>Built responsive, SEO-friendly pages that contributed to a 60% increase in traffic.</li>
-              <li>Collaborated with the team on Shopify projects and Figma designs.</li>
-            </ul>
-          </details>
-        </div>
-      </article>
-    </div>
-
-    <div class="extra">
-      <div class="extra-col reveal">
-        <h3 class="mini">Internships &amp; contract work</h3>
-        <ul class="ledger">
-          <li><span>UI/UX Intern</span><span>CyberClipper InfoTech LLP · Remote</span><time>Sep — Dec 2025</time></li>
-          <li><span>Digital Marketing, SEO &amp; Web Dev</span><span>AI With Ashok, UK · Remote</span><time>Dec 2024 — Jan 2025</time></li>
-          <li><span>Python Development Intern</span><span>Future Interns · Remote</span><time>Aug — Sep 2024</time></li>
-          <li><span>WordPress Developer Intern</span><span>Investors Forum India · Onsite</span><time>Aug — Nov 2023</time></li>
-          <li><span>Web Development Intern</span><span>Teachnook · Remote</span><time>Sep — Nov 2022</time></li>
+  <!-- ============ ABOUT + EXPERIENCE (sticky split) ============ -->
+  <div class="split">
+    <aside class="split-side">
+      <div class="side-in">
+        <div class="orb" aria-hidden="true"><span>HS</span><i></i><i></i><i></i></div>
+        <p class="side-name">Himanshu Singh</p>
+        <p class="side-role">Web developer · Dehradun, India</p>
+        <p class="side-line">I make websites that are quick to load, easy to find and calm to maintain.</p>
+        <nav class="side-nav" aria-label="On this part of the page">
+          <a href="#about"><i></i>About</a>
+          <a href="#services"><i></i>Services</a>
+          <a href="#experience"><i></i>Experience</a>
+          <a href="#toolbox"><i></i>Toolbox</a>
+        </nav>
+        <ul class="side-social">
+          <li><a href="https://www.linkedin.com/in/himanshu-singh-web-developer/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:himanshupharswan67@gmail.com">Email</a></li>
         </ul>
       </div>
-      <div class="extra-col reveal">
-        <h3 class="mini">Education</h3>
-        <ul class="ledger">
-          <li><span>B.Tech, Computer Science &amp; Engineering</span><span>Graphic Era Hill University · CGPA 7.48</span><time>2020 — 2024</time></li>
-          <li><span>Senior Secondary (10+2)</span><span>Kendriya Vidyalaya, IMA Dehradun · 79%</span><time>2020</time></li>
+    </aside>
+
+    <div class="split-main">
+      <!-- ABOUT -->
+      <section class="block" id="about" aria-labelledby="about-title">
+        <p class="tag">[02] About</p>
+        <h2 id="about-title" class="sr">About</h2>
+        <p class="lede reveal-words">I care about the part of web work most people never see: sites that stay fast, updates that don't break anything, and the SEO groundwork that helps a page get found.</p>
+        <div class="prose reveal">
+          <p>For three years I've built websites from scratch, redesigned company sites and kept more than fifty of them updated, fast and secure. Most of that work lives in <b>WordPress</b>, <b>Elementor</b> and <b>custom PHP</b>.</p>
+          <p>Lately it reaches further: <b>React apps</b> connected to WordPress, <b>Stripe and Razorpay</b> payments, REST APIs and login flows, plus automation in <b>n8n</b> and <b>GoHighLevel</b> that takes manual jobs off a team's plate. I test on real devices and browsers, write clear bug reports, and fix what I find.</p>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="block" id="services" aria-labelledby="services-title">
+        <p class="tag">[02.b] Services</p>
+        <h2 id="services-title" class="block-title reveal">What I can <span class="grad">do for you</span></h2>
+        <ul class="svc">
+          <li class="svc-card glass reveal"><span class="svc-n">01</span><h3>WordPress &amp; Elementor</h3><p>Full site builds and redesigns in Elementor, tuned for page speed and usability.</p><span class="svc-tags">WordPress · Elementor · Webflow</span></li>
+          <li class="svc-card glass reveal"><span class="svc-n">02</span><h3>Custom PHP &amp; themes</h3><p>Core-PHP WordPress themes and plugins from scratch, and careful changes to existing sites.</p><span class="svc-tags">PHP · MySQL · Git</span></li>
+          <li class="svc-card glass reveal"><span class="svc-n">03</span><h3>React &amp; integrations</h3><p>React apps connected to WordPress, Stripe and Razorpay payments, REST APIs and login flows.</p><span class="svc-tags">React · Node.js · REST</span></li>
+          <li class="svc-card glass reveal"><span class="svc-n">04</span><h3>SEO &amp; performance</h3><p>On-page and technical SEO, clean site structure, Search Console, GA4 and Core Web Vitals.</p><span class="svc-tags">Search Console · GA4 · CWV</span></li>
+          <li class="svc-card glass reveal"><span class="svc-n">05</span><h3>Automation</h3><p>n8n workflows and GoHighLevel templates, campaigns and workflows that save manual work.</p><span class="svc-tags">n8n · GoHighLevel · AI</span></li>
+          <li class="svc-card glass reveal"><span class="svc-n">06</span><h3>Testing &amp; fixes</h3><p>Cross-browser and cross-device testing, clear bug reports, and the fixes that follow.</p><span class="svc-tags">Responsive · Debugging</span></li>
         </ul>
-        <h3 class="mini">Certifications</h3>
-        <ul class="ledger">
-          <li><span>Python Basics</span><span>Geekster &amp; Coursera</span><time>2023</time></li>
-          <li><span>Advanced Cyber Security: Threats and Governance</span><span>Great Learning</span><time>2023</time></li>
-          <li><span>UI/UX Design</span><span>Investors Forum India</span><time>2023</time></li>
-        </ul>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="block" id="experience" aria-labelledby="exp-title">
+        <p class="tag">[03] Experience</p>
+        <h2 id="exp-title" class="block-title reveal">Where I've <span class="grad">done the work</span></h2>
+
+        <ol class="jobs">
+          <li class="job reveal">
+            <p class="job-when">Now</p>
+            <div class="job-main">
+              <h3>Part-time developer &amp; freelance <span class="job-at">· Independent</span></h3>
+              <p class="job-desc">Working as a part-time developer and taking on freelance projects: WordPress builds, custom PHP, speed and SEO work, integrations and automation.</p>
+              <p class="chips"><i>WordPress</i><i>PHP</i><i>SEO</i><i>n8n</i></p>
+            </div>
+          </li>
+          <li class="job reveal">
+            <p class="job-when">Feb — Apr 2026</p>
+            <div class="job-main">
+              <h3>Senior Designer &amp; Developer <span class="job-at">· <a href="https://abbottechnologies.com/" target="_blank" rel="noopener">Abbot Technologies</a></span></h3>
+              <p class="job-desc">Led two live Elementor builds, connected a React app to WordPress with Stripe payments and login, and built GoHighLevel and n8n automation.</p>
+              <details>
+                <summary>All responsibilities</summary>
+                <ul>
+                  <li>Led development of 2 live websites in Elementor, tuning page speed and usability.</li>
+                  <li>Connected a React app to WordPress, set up the Stripe payment gateway and API integrations, and built login/logout.</li>
+                  <li>Created website designs and layouts in Figma.</li>
+                  <li>Built GoHighLevel templates, campaigns and workflows that are simple to follow and manage.</li>
+                  <li>Built an n8n automation that generates and schedules social media posts.</li>
+                  <li>Tested the websites and React app on multiple devices, reported bugs and fixed them.</li>
+                </ul>
+              </details>
+              <p class="chips"><i>Elementor</i><i>React</i><i>Stripe</i><i>Figma</i><i>GoHighLevel</i><i>n8n</i></p>
+            </div>
+          </li>
+          <li class="job reveal">
+            <p class="job-when">Mar 2025 — Feb 2026</p>
+            <div class="job-main">
+              <h3>Web Developer <span class="job-at">· Xaca Technologies</span></h3>
+              <p class="job-desc">Built 45+ custom PHP websites from scratch, redesigned the company site and kept 50+ live sites updated, fast and secure.</p>
+              <details>
+                <summary>All responsibilities</summary>
+                <ul>
+                  <li>Built 45+ websites from scratch in custom PHP, focused on speed and functionality.</li>
+                  <li>Redesigned the company website in Elementor to improve engagement and visual design.</li>
+                  <li>Developed custom WordPress plugins and integrated the Razorpay payment gateway.</li>
+                  <li>Built 3 client websites from scratch with Elementor, Webflow and Node.js.</li>
+                  <li>Maintained 50+ live websites: updates, custom PHP changes, performance and security.</li>
+                  <li>Applied on-page and technical SEO, and used Google Search Console to find and resolve site errors.</li>
+                  <li>Managed hosting and deployment, improved Core Web Vitals, and tracked traffic with GA4.</li>
+                  <li>Checked sites across browsers and devices, reported bugs, and fixed them.</li>
+                </ul>
+              </details>
+              <p class="chips"><i>PHP</i><i>WordPress</i><i>Razorpay</i><i>Webflow</i><i>Node.js</i><i>GA4</i></p>
+            </div>
+          </li>
+          <li class="job reveal">
+            <p class="job-when">Jan 2024 — Jan 2025</p>
+            <div class="job-main">
+              <h3>Junior Web Developer <span class="job-at">· <a href="https://spiraclethemes.com/" target="_blank" rel="noopener">Spiracle Themes</a></span></h3>
+              <p class="job-desc">Built custom core-PHP WordPress themes, designed 450+ visual assets and shipped SEO-friendly pages behind a 60% traffic increase.</p>
+              <details>
+                <summary>All responsibilities</summary>
+                <ul>
+                  <li>Built 2+ live projects with custom core-PHP WordPress themes, using Git and GitHub.</li>
+                  <li>Designed 450+ visual assets in Canva, Microsoft Designer and Photoshop, lifting engagement by 30%.</li>
+                  <li>Built responsive, SEO-friendly pages that contributed to a 60% increase in traffic.</li>
+                  <li>Collaborated with the team on Shopify projects and Figma designs.</li>
+                </ul>
+              </details>
+              <p class="chips"><i>PHP</i><i>WordPress</i><i>Git</i><i>Shopify</i><i>Photoshop</i></p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="ledgers">
+          <div class="reveal">
+            <h3 class="mini">Internships &amp; contract work</h3>
+            <ul class="ledger">
+              <li><span>UI/UX Intern</span><span>CyberClipper InfoTech LLP · Remote</span><time>Sep — Dec 2025</time></li>
+              <li><span>Digital Marketing, SEO &amp; Web Dev</span><span>AI With Ashok, UK · Remote</span><time>Dec 2024 — Jan 2025</time></li>
+              <li><span>Python Development Intern</span><span>Future Interns · Remote</span><time>Aug — Sep 2024</time></li>
+              <li><span>WordPress Developer Intern</span><span>Investors Forum India · Onsite</span><time>Aug — Nov 2023</time></li>
+              <li><span>Web Development Intern</span><span>Teachnook · Remote</span><time>Sep — Nov 2022</time></li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <h3 class="mini">Education</h3>
+            <ul class="ledger">
+              <li><span>B.Tech, Computer Science &amp; Engineering</span><span>Graphic Era Hill University · CGPA 7.48</span><time>2020 — 2024</time></li>
+              <li><span>Senior Secondary (10+2)</span><span>Kendriya Vidyalaya, IMA Dehradun · 79%</span><time>2020</time></li>
+            </ul>
+            <h3 class="mini">Certifications</h3>
+            <ul class="ledger">
+              <li><span>Python Basics</span><span>Geekster &amp; Coursera</span><time>2023</time></li>
+              <li><span>Advanced Cyber Security: Threats and Governance</span><span>Great Learning</span><time>2023</time></li>
+              <li><span>UI/UX Design</span><span>Investors Forum India</span><time>2023</time></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- TOOLBOX -->
+      <section class="block" id="toolbox" aria-labelledby="tools-title">
+        <p class="tag">[03.b] Toolbox</p>
+        <h2 id="tools-title" class="block-title reveal">The kit I <span class="grad">reach for</span></h2>
+        <div class="kit">
+          <div class="kit-row reveal"><h3>Languages &amp; web</h3><p class="chips"><i>HTML5</i><i>CSS3</i><i>JavaScript</i><i>PHP</i><i>SQL</i></p></div>
+          <div class="kit-row reveal"><h3>Frameworks &amp; backend</h3><p class="chips"><i>React.js</i><i>Node.js</i><i>REST APIs</i><i>MySQL</i><i>Oracle</i><i>Hosting &amp; deployment</i></p></div>
+          <div class="kit-row reveal"><h3>CMS &amp; builders</h3><p class="chips"><i>WordPress</i><i>Custom plugins</i><i>Elementor</i><i>Webflow</i><i>Shopify</i></p></div>
+          <div class="kit-row reveal"><h3>SEO &amp; performance</h3><p class="chips"><i>Technical SEO</i><i>On-page SEO</i><i>Search Console</i><i>Core Web Vitals</i><i>GA4</i><i>Speed optimisation</i></p></div>
+          <div class="kit-row reveal"><h3>Integrations</h3><p class="chips"><i>Razorpay</i><i>Stripe</i><i>WordPress + React</i><i>API integration</i></p></div>
+          <div class="kit-row reveal"><h3>Automation &amp; AI</h3><p class="chips"><i>n8n</i><i>GoHighLevel</i><i>Claude</i><i>ChatGPT</i><i>Gemini</i></p></div>
+          <div class="kit-row reveal"><h3>Testing</h3><p class="chips"><i>Cross-browser</i><i>Cross-device</i><i>Responsive</i><i>Debugging</i></p></div>
+          <div class="kit-row reveal"><h3>Design &amp; tools</h3><p class="chips"><i>Figma</i><i>Canva</i><i>Photoshop</i><i>Git / GitHub</i><i>VS Code</i></p></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- ============ PLAYGROUND (physics) ============ -->
+  <section class="play" id="play" aria-labelledby="play-title">
+    <header class="sec-head sec-head-row">
+      <div>
+        <p class="tag">[04] Playground</p>
+        <h2 id="play-title" class="sec-title reveal">Off the <span class="grad">clock</span></h2>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ TOOLBOX ============ -->
-  <section class="section toolbox" aria-labelledby="tools-title">
-    <header class="s-head">
-      <span class="s-num">(05)</span>
-      <span class="s-label">Toolbox</span>
-      <h2 id="tools-title" class="s-title split">The kit I <em>reach for</em></h2>
+      <p class="sec-note reveal"><span class="hint-desk">Grab a bubble and throw it.</span><span class="hint-touch">Tap the box to shake things up.</span> These are the things I do when the laptop is shut.</p>
     </header>
-    <div class="kit">
-      <div class="kit-group reveal"><h3>Languages &amp; web</h3><p><i>HTML5</i><i>CSS3</i><i>JavaScript</i><i>PHP</i><i>SQL</i></p></div>
-      <div class="kit-group reveal"><h3>Frameworks &amp; backend</h3><p><i>React.js</i><i>Node.js</i><i>REST APIs</i><i>MySQL</i><i>Oracle</i><i>Hosting &amp; deployment</i></p></div>
-      <div class="kit-group reveal"><h3>CMS &amp; builders</h3><p><i>WordPress</i><i>Custom plugins</i><i>Elementor</i><i>Webflow</i><i>Shopify</i></p></div>
-      <div class="kit-group reveal"><h3>SEO &amp; performance</h3><p><i>Technical SEO</i><i>On-page SEO</i><i>Search Console</i><i>Core Web Vitals</i><i>GA4</i><i>Speed optimisation</i></p></div>
-      <div class="kit-group reveal"><h3>Integrations</h3><p><i>Razorpay</i><i>Stripe</i><i>WordPress + React</i><i>API integration</i></p></div>
-      <div class="kit-group reveal"><h3>Automation &amp; AI</h3><p><i>n8n</i><i>GoHighLevel</i><i>Claude</i><i>ChatGPT</i><i>Gemini</i></p></div>
-      <div class="kit-group reveal"><h3>Testing</h3><p><i>Cross-browser</i><i>Cross-device</i><i>Responsive</i><i>Debugging</i></p></div>
-      <div class="kit-group reveal"><h3>Design &amp; tools</h3><p><i>Figma</i><i>Canva</i><i>Photoshop</i><i>Git / GitHub</i><i>VS Code</i></p></div>
-    </div>
-  </section>
-
-  <!-- ============ BEYOND WORK (draggable stickers) ============ -->
-  <section class="section beyond" aria-labelledby="beyond-title">
-    <header class="s-head">
-      <span class="s-num">(06)</span>
-      <span class="s-label">Off the clock</span>
-      <h2 id="beyond-title" class="s-title split">Beyond the <em>browser</em></h2>
-      <p class="s-note">Go on, rearrange them.</p>
-    </header>
-    <div class="board">
-      <div class="sticker s1"><b>Motorcycle riding</b><span>Open roads on two wheels</span></div>
-      <div class="sticker s2"><b>Rubik's Cube</b><span>Puzzles, solved</span></div>
-      <div class="sticker s3"><b>Itihasa epics</b><span>Mahabharata &amp; Ramayana</span></div>
-      <div class="sticker s4"><b>Workouts</b><span>Staying strong and active</span></div>
-      <div class="sticker s5"><b>Mountain treks</b><span>Long trails, high views</span></div>
-      <div class="sticker s6"><b>Movies &amp; anime</b><span>Great stories on screen</span></div>
-      <div class="sticker s7"><b>Learning new tech</b><span>New skills through online courses</span></div>
-      <div class="sticker s8"><b>Tech &amp; auto news</b><span>Gadgets, bikes and cars</span></div>
-      <div class="sticker s9 trophy"><b>Football</b><span>1st place, Graphic Era University, 2024</span></div>
+    <div class="pit">
+      <canvas class="pit-canvas" aria-hidden="true"></canvas>
+      <ul class="pit-list">
+        <li data-c="ice">Motorcycle riding</li>
+        <li data-c="violet">Rubik's Cube</li>
+        <li data-c="pink">Mahabharata &amp; Ramayana</li>
+        <li data-c="mint">Workouts</li>
+        <li data-c="ice">Mountain treks</li>
+        <li data-c="violet">Movies &amp; anime</li>
+        <li data-c="mint">Learning new tech</li>
+        <li data-c="pink">Tech &amp; auto news</li>
+        <li data-c="gold">Football · 1st place, Graphic Era University, 2024</li>
+      </ul>
     </div>
   </section>
 
   <!-- ============ CONTACT ============ -->
-  <section class="contact" id="contact">
-    <p class="s-num">(07) Contact</p>
-    <h2 class="contact-title">
-      <span class="line"><span>Got a site that</span></span>
-      <span class="line"><span>needs to <em>work?</em></span></span>
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <p class="tag">[05] Contact</p>
+    <h2 id="contact-title" class="contact-title">
+      <span class="ln"><span>Got a site that</span></span>
+      <span class="ln"><span>needs to <span class="grad">work?</span></span></span>
     </h2>
+    <a class="mail magnetic" href="mailto:himanshupharswan67@gmail.com"><span>himanshupharswan67@gmail.com</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
     <div class="contact-row">
-      <a class="hello magnetic" href="mailto:himanshupharswan67@gmail.com"><span>Say<br>hello</span></a>
-      <ul class="contact-list">
-        <li>
-          <span class="k">Email</span>
-          <a href="mailto:himanshupharswan67@gmail.com">himanshupharswan67@gmail.com</a>
-          <button type="button" class="copy" data-copy="himanshupharswan67@gmail.com">Copy</button>
-        </li>
-        <li>
-          <span class="k">WhatsApp</span>
-          <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener">+91 XXXXX XXXXX</a>
-        </li>
-        <li>
-          <span class="k">LinkedIn</span>
-          <a href="https://www.linkedin.com/in/himanshu-singh-web-developer/" target="_blank" rel="noopener">himanshu-singh-web-developer</a>
-        </li>
-        <li>
-          <span class="k">Resume</span>
-          <a href="assets/HimanshuSingh_WebDeveloper.pdf" target="_blank" rel="noopener" class="cv-link">Download the PDF</a>
-        </li>
-      </ul>
+      <button type="button" class="btn btn-glass copy" data-copy="himanshupharswan67@gmail.com"><span>Copy email</span></button>
+      <a class="btn btn-glass" href="https://www.linkedin.com/in/himanshu-singh-web-developer/" target="_blank" rel="noopener"><span>LinkedIn</span></a>
+      <a class="btn btn-glass cv-link" href="assets/HimanshuSingh_WebDeveloper.pdf" target="_blank" rel="noopener"><span>Resume (PDF)</span></a>
     </div>
   </section>
 </main>
 
 <footer class="foot">
-  <div class="foot-row">
-    <span>© 2026 Himanshu Singh</span>
-    <span>Designed &amp; built in Dehradun</span>
-    <a href="#top" class="to-top">Back to top ↑</a>
-  </div>
-  <p class="foot-word" aria-hidden="true">Himanshu<em>Singh</em></p>
+  <span>© 2026 Himanshu Singh</span>
+  <span class="foot-mid">Hand-built in Dehradun · WebGL, no frameworks</span>
+  <a href="#top">Back to top ↑</a>
 </footer>
 
 <div class="toast" role="status" aria-live="polite"></div>
 
-<script src="js/config.js"></script>
-<script src="js/projects.js"></script>
-<script src="js/main.js"></script>
+<script src="js/config.js?v=10"></script>
+<script src="js/projects.js?v=10"></script>
+<script src="js/main.js?v=10"></script>
+<script src="js/gl.js?v=10"></script>
 </body>
 </html>

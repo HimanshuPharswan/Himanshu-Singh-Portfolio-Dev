@@ -4,29 +4,26 @@
 
 My personal portfolio. I'm a web developer in Dehradun, India, working mainly with WordPress and custom PHP, plus React integrations, SEO and automation with n8n and GoHighLevel.
 
-This version has a light, editorial look: warm paper, black ink and one vermilion accent, set in Fraunces, Instrument Sans and JetBrains Mono.
+This version is dark and immersive: a live liquid-glass 3D scene, glass panels, an ice-to-violet gradient and small HUD details, set in Unbounded, Geist and Geist Mono.
 
 ## What's on the site
 
-- **Intro:** a short loading screen with a counter that wipes away into the headline
-- **Hero:** a headline that rises line by line, a stack of project screenshots that tilts with the mouse, and a spinning "scroll to explore" badge
-- **Marquee:** a tilted band of skills whose speed and direction follow your scrolling
-- **About:** a statement that lights up word by word as you scroll, plus count-up stats
-- **Services:** six rows that fill with ink on hover
-- **Selected work:** six featured projects that slide sideways while the section stays pinned (a swipe row on phones)
-- **Index:** all 25 projects in one list with filters, and a floating screenshot that follows the cursor
-- **Experience:** a timeline that draws itself as you scroll, with expandable details, internships, education and certifications
-- **Toolbox:** skills grouped into eight sets
-- **Off the clock:** hobby stickers you can drag around (desktop)
-- **Contact:** email with one-click copy, WhatsApp, LinkedIn and the resume
+- **Boot screen:** a short terminal-style loader with a big gradient counter
+- **Hero:** a live WebGL scene of iridescent liquid blobs that follow the cursor (or finger), ripple when clicked and pull apart as you scroll; a scrambled-letter name reveal; Dehradun coordinates and a live local clock
+- **Stats:** four glass cards with count-up numbers and a glow that follows the pointer
+- **Selected work:** six featured projects as large cards that stack on top of each other as you scroll
+- **Archive:** all 25 projects in one table with filters, and a floating screenshot that follows the cursor
+- **About, services, experience, toolbox:** a two-column layout with a sticky profile panel and section nav on the left; the about statement lights up word by word, service cards glow under the pointer, and job details expand
+- **Playground:** hobby bubbles with real physics; grab and throw them with a mouse, or tap to shake them on a phone
+- **Contact:** the liquid scene returns behind a big closing line, with email, one-click copy, LinkedIn and the resume
 
 ## Built with
 
-Plain HTML, CSS and JavaScript, with no framework, no libraries and no build step.
+Plain HTML, CSS and JavaScript, with no framework, no libraries and no build step. The 3D scene is a single ray-marched WebGL shader (`js/gl.js`).
 
-- Custom cursor with labels, magnetic buttons and a hide-on-scroll header when using a mouse
-- Full-screen menu on phones and tablets
-- Respects the "reduce motion" system setting, and all content shows without JavaScript except the project list
+- The 3D scene only renders while the hero or contact section is on screen, and lowers its own resolution on slower devices
+- Without WebGL, a CSS gradient shows instead
+- Respects the "reduce motion" setting: the scene draws one still frame and the other animations turn off
 - WebP screenshots with JPG fallbacks
 
 ## Run it locally
