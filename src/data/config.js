@@ -48,7 +48,8 @@ const SITE_CONFIG = {
     terminalscounter:    "assets/img/terminalscounter.webp",   // Terminals Counter website screenshot
     terminalcounter:     "assets/img/terminalcounter.webp",   // TerminalCounter website screenshot
     airlineairport:      "assets/img/airlineairport.webp",   // Airline Airport website screenshot
-    onlinereservation:   "assets/img/onlinereservation.webp"  // Online Reservation Services website screenshot
+    onlinereservation:   "assets/img/onlinereservation.webp",   // Online Reservation Services website screenshot
+    techvibzacademy:     "assets/img/techvibzacademy.webp"  // TechVibz Academy website screenshot
   }
 };
 

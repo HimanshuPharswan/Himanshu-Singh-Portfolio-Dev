@@ -206,6 +206,10 @@ Online Reservation Services (WordPress, Custom theme)
 Travel information hub on a custom theme, with one search across airlines, airports, hotels, Amtrak stations and car rental brands, plus airline office and terminal guides.
 https://onlinereservationservices.com/
 
+TechVibz Academy (WordPress, PHP)
+Online IT training site with SAP, Microsoft and AI course pages, a course menu, callback and sign-up forms, learner reviews and a blog.
+https://techvibzacademy.com/en-in/
+
 Social post automation (n8n, AI)
 An n8n workflow that generates social media posts and schedules them, replacing a manual weekly task.
 

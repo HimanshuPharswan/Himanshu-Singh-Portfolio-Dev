@@ -12,7 +12,7 @@ This version is dark and immersive: a live 3D wave field of glowing dots, glass 
 - **Hero:** a WebGL field of dots that rolls like a slow sea; the cursor lifts the dots under it and a click (or tap) sends a ripple ring across; a scrambled-letter name reveal, Dehradun coordinates and a live local clock
 - **Stats:** four glass cards with count-up numbers
 - **Selected work:** six featured projects, each in a browser-style frame that shows the whole screenshot
-- **Archive:** all 25 projects in one table with filters, and a floating screenshot that follows the cursor
+- **Archive:** all 26 projects in one table with filters, and a floating screenshot that follows the cursor
 - **About, services, experience, toolbox:** a sticky profile panel and section nav on the left; the about statement lights up word by word and job details expand
 - **Tools of the trade:** a glass box full of logo balls, one per language, framework or tool; drag and throw them, or click to bounce them
 - **Off the clock:** a grid of hobby tiles, led by football

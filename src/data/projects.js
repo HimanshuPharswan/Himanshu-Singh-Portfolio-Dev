@@ -105,6 +105,10 @@ const PROJECTS = [
     desc: "All-in-one airport guide with airport search, airports grouped by country, airline terminal pages, arrivals, departures and travel tips.",
     links: [["terminalcounter.com", "https://terminalcounter.com/"]] },
 
+  { name: "TechVibz Academy", img: "techvibzacademy", cat: "custom-themes", stack: "WordPress · PHP",
+    desc: "Online IT training site with SAP, Microsoft and AI course pages, a course menu, callback and sign-up forms, learner reviews and a blog.",
+    links: [["techvibzacademy.com", "https://techvibzacademy.com/en-in/"]] },
+
   { name: "Social post automation", img: "n8n", cat: "automation", stack: "n8n · AI",
     desc: "An n8n workflow that writes social media posts and schedules them, replacing a manual weekly task.",
     links: [] },

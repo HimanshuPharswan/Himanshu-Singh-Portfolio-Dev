@@ -40,7 +40,7 @@ export function Loader({ onDone }) {
       <div className="boot-log">
         <p><span>&gt;</span> hs.portfolio v4.0 (react)</p>
         <p><span>&gt;</span> mounting components<b className="ok">ok</b></p>
-        <p><span>&gt;</span> loading 25 projects<b className="ok">ok</b></p>
+        <p><span>&gt;</span> loading 26 projects<b className="ok">ok</b></p>
         <p><span>&gt;</span> drawing the wave field<b className="ok">ok</b></p>
       </div>
       <div className="boot-num"><span className="boot-pct">{String(pct).padStart(3, "0")}</span></div>
